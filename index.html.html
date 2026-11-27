@@ -1,0 +1,1504 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#059669" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="تطبيق عمر جبيري" />
+
+  <!-- SEO Meta Tags supporting both requested titles and search keywords -->
+  <meta
+    name="description"
+    content="مراجعة شاملة مع عمر الجبيري لمؤسسة العرفان — مراجعة شاملة مع عمر جبريل المؤسسات العرفان للثالثة إعدادي (جهة فاس مكناس): المراقبة المستمرة، الامتحان المحلي، والامتحان الجهوي في الاجتماعيات، العربية، الفرنسية، الفيزياء، SVT، والتربية الإسلامية."
+  />
+  <meta
+    name="keywords"
+    content="مراجعة شاملة مع عمر الجبيري لمؤسسة العرفان, مراجعة شاملة مع عمر جبريل المؤسسات العرفان, تطبيق عمر جبيري, مؤسسة العرفان بمكناس, الثالثة إعدادي, جهة فاس مكناس, المراقبة المستمرة, الامتحان المحلي, الامتحان الجهوي, الاجتماعيات, العربية, الفرنسية, الفيزياء, SVT, التربية الإسلامية"
+  />
+  <meta name="author" content="عمر الجبيري - مؤسسة العرفان بمكناس" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_MA" />
+  <meta property="og:title" content="مراجعة شاملة مع عمر الجبيري لمؤسسة العرفان" />
+  <meta
+    property="og:description"
+    content="مراجعة شاملة مع عمر جبريل المؤسسات العرفان — منصة تفاعلية لدروس وتمارين الثالثة إعدادي (الدورة الأولى والثانية) في جميع المواد."
+  />
+
+  <title>مراجعة شاملة مع عمر الجبيري لمؤسسة العرفان</title>
+
+  <!-- Structured Data (JSON-LD) for Search Engines -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "مراجعة شاملة مع عمر الجبيري لمؤسسة العرفان",
+      "alternateName": [
+        "تطبيق عمر جبيري",
+        "مراجعة شاملة مع عمر جبريل المؤسسات العرفان"
+      ],
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web, Android, iOS",
+      "inLanguage": "ar",
+      "educationalLevel": "3rd Year Middle School (الثالثة إعدادي)",
+      "about": {
+        "@type": "Thing",
+        "name": "دروس وتمارين السنة الثالثة إعدادي - مؤسسة العرفان بمكناس - جهة فاس مكناس"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "عمر الجبيري"
+      }
+    }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      background-color: #f1f5f9;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+    .option-btn {
+      transition: transform 0.14s ease, background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .option-btn:active:not(:disabled) {
+      transform: scale(0.985);
+    }
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-card {
+      animation: fadeSlideUp 0.24s ease-out forwards;
+    }
+    .lesson-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .lesson-scroll::-webkit-scrollbar-track {
+      background: #f1f5f9;
+      border-radius: 8px;
+    }
+    .lesson-scroll::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-gradient-to-b from-emerald-50/80 via-slate-50 to-slate-100 text-slate-900">
+
+  <!-- Top Application Header -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200/90 shadow-xs">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <!-- Brand Identity on the Right (RTL start) -->
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-600 to-teal-700 text-white flex items-center justify-center font-black text-lg shrink-0 shadow-md shadow-emerald-600/20">
+          ع ج
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="text-base sm:text-xl font-black text-slate-900 truncate">
+              تطبيق عمر جبيري
+            </span>
+            <span class="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-extrabold bg-emerald-100 text-emerald-800">
+              مؤسسة العرفان بمكناس
+            </span>
+          </div>
+          <h1 class="text-xs sm:text-sm font-bold text-slate-600 truncate">
+            مراجعة شاملة مع عمر الجبيري لمؤسسة العرفان • جهة فاس مكناس
+          </h1>
+        </div>
+      </div>
+
+      <!-- Navigation & Install Controls -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          id="install-pwa-btn"
+          type="button"
+          onclick="openInstallGuide()"
+          class="px-3 py-2 rounded-xl text-xs font-extrabold bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 transition cursor-pointer"
+        >
+          تثبيت التطبيق
+        </button>
+        <button
+          id="home-btn"
+          type="button"
+          onclick="goToStep1()"
+          class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 transition cursor-pointer"
+        >
+          الصفحة الأولى
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="flex-1 w-full max-w-5xl mx-auto px-4 py-5 sm:py-7 space-y-5">
+
+    <!-- Persistent Top Banner -->
+    <div id="persistent-platform-banner" class="bg-gradient-to-l from-emerald-700 via-emerald-600 to-teal-700 rounded-3xl p-5 sm:p-6 text-white shadow-lg shadow-emerald-700/15">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div class="space-y-1.5 max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-xs font-extrabold backdrop-blur-xs flex-wrap">
+            <span>تطبيق عمر جبيري</span>
+            <span>•</span>
+            <span>مراجعة شاملة مع عمر الجبيري لمؤسسة العرفان</span>
+            <span>•</span>
+            <span id="banner-breadcrumb-stage">الصفحة الأولى: المحطة التقويمية</span>
+          </div>
+          <h2 class="text-xl sm:text-2xl md:text-3xl font-black leading-tight">
+            منصة الدروس والتمارين التفاعلية للثالثة إعدادي
+          </h2>
+          <p class="text-xs sm:text-sm text-emerald-50/95 leading-relaxed">
+            جميع دروس وتمارين الدورة الأولى والدورة الثانية للسنة الثالثة إعدادي (جهة فاس مكناس)، مع خلط عشوائي حقيقي للاختيارات (أ، ب، ج، د) وتصحيح فوري وشرح مبسط.
+          </p>
+        </div>
+
+        <!-- Live Counters -->
+        <div class="grid grid-cols-3 gap-2.5 bg-white/10 backdrop-blur-xs rounded-2xl p-3.5 border border-white/15 shrink-0 text-center">
+          <div>
+            <div class="text-xl sm:text-2xl font-black" id="stat-total-lessons">0</div>
+            <div class="text-[11px] font-bold text-emerald-100">درس شامل</div>
+          </div>
+          <div class="border-x border-white/15 px-2">
+            <div class="text-xl sm:text-2xl font-black" id="stat-matching-questions">0</div>
+            <div class="text-[11px] font-bold text-emerald-100">تمرين وسؤال</div>
+          </div>
+          <div>
+            <div class="text-xl sm:text-2xl font-black" id="stat-best-score">0%</div>
+            <div class="text-[11px] font-bold text-emerald-100">أفضل نتيجة</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step Breadcrumb Navigation -->
+      <div class="mt-4 pt-3.5 border-t border-white/15 flex flex-wrap items-center justify-between gap-2 text-xs font-extrabold">
+        <div class="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onclick="goToStep1()"
+            class="px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-white transition cursor-pointer"
+          >
+            1. المحطة التقويمية
+          </button>
+          <span class="text-emerald-200">←</span>
+          <button
+            type="button"
+            onclick="goToStep2()"
+            class="px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-white transition cursor-pointer"
+          >
+            2. المادة الدراسية
+          </button>
+          <span class="text-emerald-200">←</span>
+          <button
+            type="button"
+            onclick="goToStep3()"
+            class="px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-white transition cursor-pointer"
+          >
+            3. الدروس والتمارين
+          </button>
+        </div>
+        <div id="banner-selection-summary" class="text-emerald-100">
+          المحطة: المراقبة المستمرة
+        </div>
+      </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- STEP 1 (الصفحة الأولى): ASSESSMENT STAGE SELECTION                   -->
+    <!-- =================================================================== -->
+    <section id="step1-stage-view" class="space-y-4 animate-card">
+      <div class="bg-white rounded-3xl p-5 sm:p-7 border border-slate-200/90 shadow-xs space-y-5">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800 mb-1.5">
+            الصفحة الأولى • الخطوة 1
+          </span>
+          <h3 class="text-lg sm:text-2xl font-black text-slate-900">
+            اختر المحطة التقويمية للانطلاق
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+            اضغط على إحدى الخانات الثلاث التالية للانتقال مباشرة إلى اختيار المادة الدراسية.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <!-- Stage 1: المراقبة المستمرة -->
+          <button
+            type="button"
+            data-stage="continuous"
+            onclick="chooseStageAndGoStep2('continuous')"
+            class="stage-card text-right p-5 sm:p-6 rounded-3xl border-2 transition cursor-pointer flex flex-col justify-between gap-4 hover:shadow-md"
+          >
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-xl text-xs font-extrabold bg-emerald-100 text-emerald-800">
+                الدورتان 1 و 2
+              </span>
+              <span class="stage-check w-7 h-7 rounded-full flex items-center justify-center text-xs font-black">←</span>
+            </div>
+            <div class="space-y-1.5">
+              <div class="text-lg sm:text-xl font-black text-slate-900">المراقبة المستمرة</div>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                دروس وتمارين الدورة الأولى والدورة الثانية لمواكبة فروض المراقبة المستمرة في مؤسسة العرفان بمكناس.
+              </p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs font-extrabold text-emerald-700">
+              <span>اختيار المادة</span>
+              <span>6 مواد دراسية</span>
+            </div>
+          </button>
+
+          <!-- Stage 2: الامتحان المحلي -->
+          <button
+            type="button"
+            data-stage="local"
+            onclick="chooseStageAndGoStep2('local')"
+            class="stage-card text-right p-5 sm:p-6 rounded-3xl border-2 transition cursor-pointer flex flex-col justify-between gap-4 hover:shadow-md"
+          >
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-xl text-xs font-extrabold bg-sky-100 text-sky-800">
+                الامتحان الموحد المحلي
+              </span>
+              <span class="stage-check w-7 h-7 rounded-full flex items-center justify-center text-xs font-black">←</span>
+            </div>
+            <div class="space-y-1.5">
+              <div class="text-lg sm:text-xl font-black text-slate-900">الامتحان المحلي</div>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                مراجعة وتمارين مركزة للدروس المقررة في الامتحان المحلي للسنة الثالثة إعدادي مع تصحيح فوري.
+              </p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs font-extrabold text-sky-700">
+              <span>اختيار المادة</span>
+              <span>تمارين محلية</span>
+            </div>
+          </button>
+
+          <!-- Stage 3: الامتحان الجهوي -->
+          <button
+            type="button"
+            data-stage="regional"
+            onclick="chooseStageAndGoStep2('regional')"
+            class="stage-card text-right p-5 sm:p-6 rounded-3xl border-2 transition cursor-pointer flex flex-col justify-between gap-4 hover:shadow-md"
+          >
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-xl text-xs font-extrabold bg-amber-100 text-amber-900">
+                جهة فاس مكناس
+              </span>
+              <span class="stage-check w-7 h-7 rounded-full flex items-center justify-center text-xs font-black">←</span>
+            </div>
+            <div class="space-y-1.5">
+              <div class="text-lg sm:text-xl font-black text-slate-900">الامتحان الجهوي</div>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                استعداد شامل وتمارين جهوية لدروس الدورة الأولى والثانية لجهة فاس مكناس.
+              </p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs font-extrabold text-amber-800">
+              <span>اختيار المادة</span>
+              <span>مراجعة جهوية</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- STEP 2 (الخطوة الثانية): SUBJECT SELECTION                          -->
+    <!-- =================================================================== -->
+    <section id="step2-subject-view" class="hidden space-y-4 animate-card">
+      <div class="bg-white rounded-3xl p-5 sm:p-7 border border-slate-200/90 shadow-xs space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <span id="step2-stage-badge" class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800 mb-1.5">
+              المراقبة المستمرة
+            </span>
+            <h3 class="text-lg sm:text-2xl font-black text-slate-900">
+              الخطوة الثانية: اختر المادة الدراسية
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+              اختر إحدى المواد الست لعرض جميع دروسها وتمارينها (الدورة الأولى والثانية).
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onclick="goToStep1()"
+            class="px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 transition cursor-pointer"
+          >
+            → تغيير المحطة التقويمية
+          </button>
+        </div>
+
+        <div id="subjects-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- STEP 3 (الخطوة الثالثة): LESSONS & EXERCISES CATALOG               -->
+    <!-- =================================================================== -->
+    <section id="step3-lessons-view" class="hidden space-y-5 animate-card">
+      <div class="bg-white rounded-3xl p-5 sm:p-7 border border-slate-200/90 shadow-xs space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div>
+            <div class="flex items-center gap-2 flex-wrap mb-1.5">
+              <span id="step3-stage-badge" class="px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
+                المراقبة المستمرة
+              </span>
+              <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-slate-100 text-slate-700">
+                الدورة الأولى + الدورة الثانية
+              </span>
+            </div>
+            <h3 class="text-lg sm:text-2xl font-black text-slate-900">
+              الخطوة الثالثة: الدروس والتمارين المتاحة لـ <span id="current-subject-label" class="text-emerald-700">الاجتماعيات</span>
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+              حدد الدروس المطلوبة واضبط الصعوبة وعدد الأسئلة، ثم انطلق بضغطة واحدة.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onclick="goToStep2()"
+              class="px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 transition cursor-pointer"
+            >
+              → تغيير المادة
+            </button>
+            <button
+              type="button"
+              onclick="goToStep1()"
+              class="px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 transition cursor-pointer"
+            >
+              تغيير المحطة
+            </button>
+          </div>
+        </div>
+
+        <!-- Filters & Quiz Configuration Controls -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+          <div>
+            <label for="semester-filter" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+              الدورة الدراسية:
+            </label>
+            <select
+              id="semester-filter"
+              onchange="onFilterChange()"
+              class="w-full rounded-2xl border-2 border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs sm:text-sm font-extrabold text-slate-800 focus:outline-none focus:border-emerald-500"
+            >
+              <option value="all">جميع الدروس (الدورة 1 + الدورة 2)</option>
+              <option value="sem1">دروس الدورة الأولى فقط</option>
+              <option value="sem2">دروس الدورة الثانية فقط</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="difficulty-select" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+              مستوى الصعوبة:
+            </label>
+            <select
+              id="difficulty-select"
+              onchange="onFilterChange()"
+              class="w-full rounded-2xl border-2 border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs sm:text-sm font-extrabold text-slate-800 focus:outline-none focus:border-emerald-500"
+            >
+              <option value="all">جميع المستويات</option>
+              <option value="easy">سهل</option>
+              <option value="medium">متوسط</option>
+              <option value="hard">صعب / جهوي</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="question-limit" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+              عدد الأسئلة والتمارين:
+            </label>
+            <select
+              id="question-limit"
+              onchange="updateSetupSummary()"
+              class="w-full rounded-2xl border-2 border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs sm:text-sm font-extrabold text-slate-800 focus:outline-none focus:border-emerald-500"
+            >
+              <option value="10">10 أسئلة / تمارين</option>
+              <option value="20">20 سؤالاً / تمريناً</option>
+              <option value="30">30 سؤالاً / تمريناً</option>
+              <option value="50">50 سؤالاً / تمريناً</option>
+              <option value="75">75 سؤالاً / تمريناً (أو الكل المتاح)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="order-mode" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+              الترتيب والاختيارات:
+            </label>
+            <select
+              id="order-mode"
+              class="w-full rounded-2xl border-2 border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs sm:text-sm font-extrabold text-slate-800 focus:outline-none focus:border-emerald-500"
+            >
+              <option value="shuffle">خلط عشوائي (الأسئلة + أ/ب/ج/د)</option>
+              <option value="sequential">متسلسل حسب الدروس (أ/ب/ج/د عشوائي)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Bulk Selection Actions -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div id="lessons-count-caption" class="text-xs sm:text-sm font-extrabold text-slate-700"></div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onclick="selectAllVisibleLessons()"
+              class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-emerald-600 hover:bg-emerald-700 text-white transition cursor-pointer"
+            >
+              تحديد كل الدروس الظاهرة
+            </button>
+            <button
+              type="button"
+              onclick="clearVisibleLessons()"
+              class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 transition cursor-pointer"
+            >
+              إلغاء التحديد
+            </button>
+          </div>
+        </div>
+
+        <!-- Lessons & Exercises List -->
+        <div id="lessons-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3 max-h-[540px] overflow-y-auto lesson-scroll pr-1"></div>
+
+        <!-- Alert Box (replaces alert/confirm) -->
+        <div id="setup-alert" class="hidden rounded-2xl bg-rose-50 border border-rose-200 text-rose-700 px-4 py-3 text-sm font-extrabold">
+          اختر درساً واحداً على الأقل من الدروس الظاهرة أو اضغط على «تحديد كل الدروس الظاهرة» لبدء التمارين.
+        </div>
+
+        <!-- One-Click Start Button -->
+        <div class="pt-2">
+          <button
+            id="start-quiz-btn"
+            type="button"
+            onclick="startQuiz()"
+            class="w-full py-4 px-6 rounded-2xl bg-gradient-to-l from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 active:scale-[0.99] text-white font-black text-base sm:text-lg shadow-xl shadow-emerald-600/20 transition flex items-center justify-center gap-3 cursor-pointer"
+          >
+            <span>ابدأ التمارين والكويز التفاعلي الآن</span>
+            <span id="start-badge" class="px-3 py-1 rounded-full bg-white/20 text-sm font-extrabold">
+              0 سؤال
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 4. ACTIVE QUIZ VIEW                                                 -->
+    <!-- =================================================================== -->
+    <section id="quiz-view" class="hidden space-y-5 animate-card">
+      <!-- Score & Progress Bar -->
+      <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200/90 shadow-xs space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="q-counter" class="text-sm sm:text-base font-black text-slate-900">
+              السؤال 1 من 10
+            </span>
+            <span id="q-subject-tag" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-amber-100 text-amber-800">
+              الاجتماعيات
+            </span>
+            <span id="q-difficulty-tag" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-slate-100 text-slate-700">
+              متوسط
+            </span>
+          </div>
+
+          <div class="flex items-center gap-2 text-xs sm:text-sm font-extrabold">
+            <span class="px-3 py-1 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200">
+              النقط: <span id="score-value">0</span> / <span id="total-questions-label">10</span>
+            </span>
+            <span id="streak-pill" class="px-3 py-1 rounded-xl bg-amber-50 text-amber-700 border border-amber-200">
+              تتابع: <span id="streak-value">0</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+          <div
+            id="progress-bar"
+            class="h-full bg-gradient-to-l from-emerald-500 to-teal-600 rounded-full transition-all duration-300"
+            style="width: 10%;"
+          ></div>
+        </div>
+      </div>
+
+      <!-- Question Card -->
+      <div id="question-card" class="bg-white rounded-3xl p-5 sm:p-7 border border-slate-200/90 shadow-xs space-y-5">
+        <div class="space-y-1.5">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-extrabold text-emerald-700">
+            <span id="q-lesson-name">الدرس</span>
+            <span id="q-semester-name" class="text-slate-400">المراقبة المستمرة</span>
+          </div>
+          <h2 id="q-text" class="text-lg sm:text-2xl font-black text-slate-900 leading-relaxed pt-1">
+            نص السؤال
+          </h2>
+        </div>
+
+        <!-- Shuffled Options (أ، ب، ج، د) -->
+        <div id="options-container" class="space-y-3"></div>
+
+        <!-- Instant Feedback -->
+        <div id="feedback-box" class="hidden rounded-2xl p-4 border transition-all">
+          <div class="flex items-start gap-3">
+            <div id="feedback-icon" class="w-7 h-7 rounded-full flex items-center justify-center font-black text-sm shrink-0 mt-0.5">
+              ✓
+            </div>
+            <div class="space-y-1 flex-1">
+              <div id="feedback-title" class="font-black text-sm sm:text-base"></div>
+              <p id="feedback-explanation" class="text-xs sm:text-sm leading-relaxed text-slate-700"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="pt-3 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100">
+          <div class="flex items-center gap-2">
+            <button
+              id="prev-btn"
+              type="button"
+              onclick="prevQuestion()"
+              class="px-4 py-3 rounded-2xl font-extrabold text-sm bg-slate-100 hover:bg-slate-200 text-slate-700 disabled:opacity-40 disabled:pointer-events-none transition cursor-pointer"
+            >
+              السابق
+            </button>
+            <button
+              type="button"
+              onclick="goToStep3()"
+              class="px-4 py-3 rounded-2xl font-extrabold text-sm bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 transition cursor-pointer"
+            >
+              العودة للدروس
+            </button>
+          </div>
+
+          <button
+            id="next-btn"
+            type="button"
+            onclick="nextQuestion()"
+            class="flex-1 sm:flex-initial px-7 py-3.5 rounded-2xl font-black text-sm sm:text-base bg-emerald-600 hover:bg-emerald-700 text-white shadow-md shadow-emerald-600/20 transition cursor-pointer"
+          >
+            السؤال التالي
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. FINAL SUMMARY & MISTAKE REVIEW VIEW                              -->
+    <!-- =================================================================== -->
+    <section id="summary-view" class="hidden space-y-6 animate-card">
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-xs text-center space-y-4">
+        <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-emerald-100 text-emerald-700 text-2xl font-black mx-auto">
+          ★
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900">
+          نتيجتك في مراجعة شاملة مع عمر الجبيري لمؤسسة العرفان
+        </h2>
+        <p id="summary-message" class="text-sm sm:text-base text-slate-600 max-w-xl mx-auto">
+          أحسنت! واصل التدرب لضمان التفوق في الامتحان.
+        </p>
+
+        <div class="grid grid-cols-3 gap-3 max-w-lg mx-auto pt-2">
+          <div class="rounded-2xl bg-emerald-50 border border-emerald-200 p-3.5">
+            <div id="final-score" class="text-xl sm:text-2xl font-black text-emerald-700">0/0</div>
+            <div class="text-xs font-extrabold text-emerald-800 mt-0.5">الإجابات الصحيحة</div>
+          </div>
+          <div class="rounded-2xl bg-sky-50 border border-sky-200 p-3.5">
+            <div id="final-percent" class="text-xl sm:text-2xl font-black text-sky-700">0%</div>
+            <div class="text-xs font-extrabold text-sky-800 mt-0.5">النسبة المئوية</div>
+          </div>
+          <div class="rounded-2xl bg-rose-50 border border-rose-200 p-3.5">
+            <div id="final-mistakes" class="text-xl sm:text-2xl font-black text-rose-700">0</div>
+            <div class="text-xs font-extrabold text-rose-800 mt-0.5">أخطاء للمراجعة</div>
+          </div>
+        </div>
+
+        <div class="pt-4 flex flex-wrap items-center justify-center gap-3">
+          <button
+            type="button"
+            onclick="restartCurrentQuiz()"
+            class="px-5 py-3.5 rounded-2xl font-black text-sm sm:text-base bg-emerald-600 hover:bg-emerald-700 text-white shadow-md transition cursor-pointer"
+          >
+            إعادة الاختبار بترتيب جديد
+          </button>
+          <button
+            id="review-mistakes-btn"
+            type="button"
+            onclick="reviewMistakes()"
+            class="px-5 py-3.5 rounded-2xl font-black text-sm sm:text-base bg-amber-500 hover:bg-amber-600 text-white shadow-md transition cursor-pointer"
+          >
+            مراجعة الأخطاء فقط
+          </button>
+          <button
+            type="button"
+            onclick="goToStep3()"
+            class="px-5 py-3.5 rounded-2xl font-extrabold text-sm sm:text-base bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 transition cursor-pointer"
+          >
+            العودة إلى الدروس والتمارين
+          </button>
+        </div>
+      </div>
+
+      <div id="review-list" class="space-y-3"></div>
+    </section>
+
+  </main>
+
+  <!-- Install / Publishing Guide Modal -->
+  <div id="install-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 space-y-4 shadow-2xl border border-slate-200 animate-card">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-black text-slate-900">تثبيت ونشر «تطبيق عمر جبيري»</h3>
+        <button
+          type="button"
+          onclick="closeInstallGuide()"
+          class="w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-black cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
+      <div class="space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
+        <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200">
+          <div class="font-black text-emerald-900 mb-1">1. التثبيت على الهاتف (الشاشة الرئيسية):</div>
+          <p>بعد رفع الملف كـ <code>index.html</code> على رابط مجاني (GitHub Pages أو Netlify أو Vercel)، افتحه في Chrome ثم اختر <strong>«الإضافة إلى الشاشة الرئيسية»</strong> ليظهر باسم <strong>تطبيق عمر جبيري</strong>.</p>
+        </div>
+        <div class="p-3.5 rounded-2xl bg-sky-50 border border-sky-200">
+          <div class="font-black text-sky-900 mb-1">2. الأرشفة في بحث جوجل (Google Search):</div>
+          <p>أضف رابطك المنشور إلى <strong>Google Search Console</strong> واطلب الفهرسة (Request Indexing) ليظهر عند البحث عن <strong>مراجعة شاملة مع عمر الجبيري لمؤسسة العرفان</strong> أو <strong>مراجعة شاملة مع عمر جبريل المؤسسات العرفان</strong>.</p>
+        </div>
+      </div>
+      <button
+        type="button"
+        onclick="closeInstallGuide()"
+        class="w-full py-3 rounded-2xl bg-slate-900 text-white font-extrabold text-sm cursor-pointer"
+      >
+        فهمت، شكراً
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="py-4 px-4 text-center text-xs text-slate-500 border-t border-slate-200/80 bg-white/80">
+    <strong>تطبيق عمر جبيري</strong> • <strong>مراجعة شاملة مع عمر الجبيري لمؤسسة العرفان</strong> • مؤسسة العرفان بمكناس — جهة فاس مكناس
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. CURRICULUM DATA: STAGES, 6 SUBJECTS, SEMESTER 1 & 2 LESSONS, QUESTIONS
+    // =========================================================================
+    const STAGES = {
+      continuous: { id: "continuous", label: "المراقبة المستمرة" },
+      local: { id: "local", label: "الامتحان المحلي" },
+      regional: { id: "regional", label: "الامتحان الجهوي" }
+    };
+
+    const SUBJECTS = [
+      { id: "الاجتماعيات", name: "الاجتماعيات", subtitle: "التاريخ (10 دروس) • الجغرافيا (11 درساً) • التربية على المواطنة (9 دروس)", badge: "bg-amber-100 text-amber-800" },
+      { id: "العربية", name: "العربية", subtitle: "الدورة الأولى والدورة الثانية • الدرس اللغوي، النصوص والتعبير والإنشاء", badge: "bg-emerald-100 text-emerald-800" },
+      { id: "الفرنسية", name: "الفرنسية", subtitle: "Semestres 1 & 2 • Lecture, Langue et Production écrite", badge: "bg-sky-100 text-sky-800" },
+      { id: "الفيزياء", name: "الفيزياء", subtitle: "الدورة الأولى والدورة الثانية • الميكانيك، الكهرباء والكيمياء", badge: "bg-indigo-100 text-indigo-800" },
+      { id: "SVT", name: "علوم الحياة والأرض SVT", subtitle: "الدورة الأولى والدورة الثانية • الهضم، الدم، الجهاز العصبي، العضلة والمناعة", badge: "bg-teal-100 text-teal-800" },
+      { id: "التربية الإسلامية", name: "التربية الإسلامية", subtitle: "الدورة الأولى والدورة الثانية • التزكية، الاقتداء، الاستجابة، القسط والحكمة", badge: "bg-rose-100 text-rose-800" }
+    ];
+
+    const LESSONS = [
+      // --- الاجتماعيات: التاريخ (10 دروس) ---
+      { id: "soc_h1", subject: "الاجتماعيات", semester: "sem1", title: "التاريخ [الدورة 1]: ازدهار الرأسمالية الأوروبية خلال القرن 19", exercise: "تمرين تطبيقي: ربط الثورة الصناعية والتركيز الرأسمالي ودور الأبناك بتطور الاقتصاد الأوروبي." },
+      { id: "soc_h2", subject: "الاجتماعيات", semester: "sem1", title: "التاريخ [الدورة 1]: ميلاد الإمبريالية والتنافس الاستعماري ومؤتمر برلين", exercise: "تمرين تطبيقي: تحليل الدوافع الاقتصادية والسياسية للإمبريالية وأهداف مؤتمر برلين (1884-1885)." },
+      { id: "soc_h3", subject: "الاجتماعيات", semester: "sem1", title: "التاريخ [الدورة 1]: الضغط الاستعماري على المغرب ومحاولات الإصلاح", exercise: "تمرين تطبيقي: تصنيف الضغوط العسكرية والدبلوماسية والإصلاحات المخزنية ومحدوديتها." },
+      { id: "soc_h4", subject: "الاجتماعيات", semester: "sem1", title: "التاريخ [الدورة 1]: الحرب العالمية الأولى (الأسباب والنتائج)", exercise: "تمرين تطبيقي: تحديد عوامل الحرب العالمية الأولى، مراحلها، والنتائج الترابية والسياسية والاجتماعية." },
+      { id: "soc_h5", subject: "الاجتماعيات", semester: "sem1", title: "التاريخ [الدورة 1]: أزمة 1929 ونتائجها على الدول الرأسمالية ومستعمراتها", exercise: "تمرين تطبيقي: تتبع انطلاق الأزمة من بورصة وول ستريت وانتشارها اقتصادياً واجتماعياً وسياسياً." },
+      { id: "soc_h6", subject: "الاجتماعيات", semester: "sem2", title: "التاريخ [الدورة 2]: الأنظمة الديكتاتورية (النازية والفاشية) والحرب العالمية الثانية", exercise: "تمرين جهوي: إبراز ظروف صعود الأنظمة الديكتاتورية وأسباب ونتائج الحرب العالمية الثانية." },
+      { id: "soc_h7", subject: "الاجتماعيات", semester: "sem2", title: "التاريخ [الدورة 2]: نظام الحماية بالمغرب والاستغلال الاستعماري", exercise: "تمرين جهوي: تحليل بنود معاهدة الحماية (30 مارس 1912) ومظاهر الاستغلال الفلاحي والمنجمي والتجاري." },
+      { id: "soc_h8", subject: "الاجتماعيات", semester: "sem2", title: "التاريخ [الدورة 2]: نضال المغرب من أجل استكمال وحدته الترابية", exercise: "تمرين جهوي: تتبع مراحل الكفاح المسلح والعمل السياسي واسترجاع الأقاليم المغربية." },
+      { id: "soc_h9", subject: "الاجتماعيات", semester: "sem2", title: "التاريخ [الدورة 2]: القضية الفلسطينية والصراع العربي الإسرائيلي", exercise: "تمرين جهوي: فهم جذور القضية الفلسطينية وتطور الصراع العربي الإسرائيلي ومواقف الأطراف." },
+      { id: "soc_h10", subject: "الاجتماعيات", semester: "sem2", title: "التاريخ [الدورة 2]: المغرب وبناء الدولة الحديثة", exercise: "تمرين جهوي: إبراز أوراش البناء المؤسساتي والدستوري والاقتصادي والاجتماعي بعد الاستقلال." },
+
+      // --- الاجتماعيات: الجغرافيا (11 درساً) ---
+      { id: "soc_g1", subject: "الاجتماعيات", semester: "sem1", title: "الجغرافيا [الدورة 1]: المغرب العربي: عناصر الوحدة والتنوع", exercise: "تمرين تطبيقي: استخراج أسس الوحدة التاريخية والثقافية والحضارية والتنوع الطبيعي والبشري." },
+      { id: "soc_g2", subject: "الاجتماعيات", semester: "sem1", title: "الجغرافيا [الدورة 1]: المغرب العربي بين التكامل والتحديات", exercise: "تمرين تطبيقي: رصد إمكانيات التكامل الاقتصادي والتحديات الديموغرافية والبيئية والاندماجية." },
+      { id: "soc_g3", subject: "الاجتماعيات", semester: "sem1", title: "الجغرافيا [الدورة 1]: اتحاد المغرب العربي خيار استراتيجي للتكتل الإقليمي", exercise: "تمرين تطبيقي: تبيان أهمية التكتل الإقليمي لمواجهة العولمة وتقوية القدرة التنافسية." },
+      { id: "soc_g4", subject: "الاجتماعيات", semester: "sem1", title: "الجغرافيا [الدورة 1]: روسيا ورهانات التحول", exercise: "تمرين تطبيقي: تحليل مظاهر التحول الاقتصادي والاجتماعي في روسيا ومشاكل الانتقال نحو اقتصاد السوق." },
+      { id: "soc_g5", subject: "الاجتماعيات", semester: "sem1", title: "الجغرافيا [الدورة 1]: اليابان قوة تجارية كبرى", exercise: "تمرين تطبيقي: تفسير مظاهر القوة التجارية والصناعية لليابان رغم محدودية الموارد الطبيعية." },
+      { id: "soc_g6", subject: "الاجتماعيات", semester: "sem2", title: "الجغرافيا [الدورة 2]: الولايات المتحدة الأمريكية قوة اقتصادية عظمى", exercise: "تمرين جهوي: إبراز مقومات القوة الفلاحية والصناعية والتجارية للولايات المتحدة والتحديات التي تواجهها." },
+      { id: "soc_g7", subject: "الاجتماعيات", semester: "sem2", title: "الجغرافيا [الدورة 2]: الاتحاد الأوروبي: إمكانياته ومكانته الاقتصادية", exercise: "تمرين جهوي: تتبع مراحل الاندماج الأوروبي ومظاهر قوته الاقتصادية والمعيقات الديموغرافية والجهوية." },
+      { id: "soc_g8", subject: "الاجتماعيات", semester: "sem2", title: "الجغرافيا [الدورة 2]: الصين قوة اقتصادية صاعدة", exercise: "تمرين جهوي: تحليل عوامل صعود الاقتصاد الصيني ومظاهره والتحديات الاجتماعية والمجالية." },
+      { id: "soc_g9", subject: "الاجتماعيات", semester: "sem2", title: "الجغرافيا [الدورة 2]: البرازيل: نمو اقتصادي وتباينات سوسيو-مجالية", exercise: "تمرين جهوي: رصد مظاهر النمو الاقتصادي بالبرازيل واستمرار التفاوتات الاجتماعية والجهوية." },
+      { id: "soc_g10", subject: "الاجتماعيات", semester: "sem2", title: "الجغرافيا [الدورة 2]: كوريا الجنوبية نموذج بلد حديث العهد بالنمو الاقتصادي", exercise: "تمرين جهوي: إبراز أسس النهضة الاقتصادية لكوريا الجنوبية واعتمادها على التكنولوجيا والتصدير." },
+      { id: "soc_g11", subject: "الاجتماعيات", semester: "sem2", title: "الجغرافيا [الدورة 2]: نيجيريا بين الغنى الطبيعي والضعف التنموي", exercise: "تمرين جهوي: مقارنة غنى نيجيريا بالموارد النفطية والفلاحية بمؤشرات التنمية البشرية والاجتماعية." },
+
+      // --- الاجتماعيات: التربية على المواطنة (9 دروس) ---
+      { id: "soc_c_1", subject: "الاجتماعيات", semester: "sem1", title: "التربية على المواطنة [الدورة 1]: المشاركة حق وواجب", exercise: "تمرين تطبيقي: التمييز بين أبعاد المشاركة كحق مكفول وكواجب وطني ومدني." },
+      { id: "soc_c_2", subject: "الاجتماعيات", semester: "sem1", title: "التربية على المواطنة [الدورة 1]: ننتخب ممثلينا في مجلس المؤسسة", exercise: "تمرين تطبيقي: معرفة أدوار مجلس التدبير ومجالس المؤسسة ومراحل انتخاب ممثلي التلاميذ." },
+      { id: "soc_c_3", subject: "الاجتماعيات", semester: "sem1", title: "التربية على المواطنة [الدورة 1]: المشاكل الاجتماعية: مسؤولية الدولة والأفراد والجماعات", exercise: "تمرين تطبيقي: تصنيف المشاكل الاجتماعية وتحديد أدوار الدولة والمجتمع المدني والأفراد في معالجتها." },
+      { id: "soc_c_4", subject: "الاجتماعيات", semester: "sem1", title: "التربية على المواطنة [الدورة 1]: التخليق ونهج المقاربة التشاركية في معالجة مشكل اجتماعي", exercise: "تمرين تطبيقي: خطوات تشخيص مشكل اجتماعي واقتراح حلول تشاركية قائمة على النزاهة والمسؤولية." },
+      { id: "soc_c_5", subject: "الاجتماعيات", semester: "sem2", title: "التربية على المواطنة [الدورة 2]: نحن والتراث الإنساني", exercise: "تمرين جهوي: التمييز بين أنواع التراث الوطني والإنساني وسبل التعريف به وصيانته." },
+      { id: "soc_c_6", subject: "الاجتماعيات", semester: "sem2", title: "التربية على المواطنة [الدورة 2]: الحفاظ على الموارد الطبيعية وتنميتها", exercise: "تمرين جهوي: تحليل وضعية الموارد الطبيعية بالمغرب وآليات التدبير المستدام لها." },
+      { id: "soc_c_7", subject: "الاجتماعيات", semester: "sem2", title: "التربية على المواطنة [الدورة 2]: المغرب وحوار الأديان والسلم العالمي", exercise: "تمرين جهوي: إبراز إسهام المغرب في ترسيخ التعايش وحوار الأديان ونشر ثقافة السلم." },
+      { id: "soc_c_8", subject: "الاجتماعيات", semester: "sem2", title: "التربية على المواطنة [الدورة 2]: المغرب والسلم العالمي", exercise: "تمرين جهوي: رصد مبادرات المغرب الدبلوماسية والإنسانية في دعم الأمن والاستقرار الدوليين." },
+      { id: "soc_c_9", subject: "الاجتماعيات", semester: "sem2", title: "التربية على المواطنة [الدورة 2]: تخليق الحياة العامة والمرفق العمومي", exercise: "تمرين جهوي: تحديد قيم النزاهة والشفافية والربط بين المسؤولية والمحاسبة في المرفق العمومي." },
+
+      // --- العربية (الدورة 1 والدورة 2) ---
+      { id: "ar_1", subject: "العربية", semester: "sem1", title: "العربية [الدورة 1]: اسم الفاعل واسم المفعول وصياغتهما", exercise: "تمرين لغوي: صياغة اسم الفاعل واسم المفعول من الأفعال الثلاثية وغير الثلاثية." },
+      { id: "ar_2", subject: "العربية", semester: "sem1", title: "العربية [الدورة 1]: صيغ المبالغة واسما الزمان والمكان", exercise: "تمرين لغوي: التمييز بين أوزان صيغ المبالغة وأوزان اسمي الزمان والمكان." },
+      { id: "ar_3", subject: "العربية", semester: "sem1", title: "العربية [الدورة 1]: اسم الآلة والتعبير والإنشاء (السيرة الذاتية والغيرية)", exercise: "تمرين لغوي وإنشائي: تحديد أوزان اسم الآلة وتقنيات كتابة السيرة." },
+      { id: "ar_4", subject: "العربية", semester: "sem1", title: "العربية [الدورة 1]: النصوص القرائية (القيم الوطنية والإنسانية والاجتماعية)", exercise: "تمرين قرائي: استخراج الفكرة العامة، الحقول المعجمية، والقيم المتضمنة في النصوص." },
+      { id: "ar_5", subject: "العربية", semester: "sem2", title: "العربية [الدورة 2]: أسلوبا التعجب والنداء", exercise: "تمرين جهوي: صياغة أسلوبي التعجب والنداء وإعراب عناصرهما بدقة." },
+      { id: "ar_6", subject: "العربية", semester: "sem2", title: "العربية [الدورة 2]: أسلوبا الاختصاص والاستثناء", exercise: "تمرين جهوي: تحديد حكم المستثنى بـ «إلا» و«غير» و«سوى» وأحكام أسلوب الاختصاص." },
+      { id: "ar_7", subject: "العربية", semester: "sem2", title: "العربية [الدورة 2]: النصوص والإنشاء (الحجاج، القيم الحضارية والبيئية)", exercise: "تمرين جهوي: بناء حجة مقنعة وتوظيف الروابط المنطقية في التعبير والإنشاء." },
+
+      // --- الفرنسية (Semestres 1 & 2) ---
+      { id: "fr_1", subject: "الفرنسية", semester: "sem1", title: "Français [Semestre 1]: L'expression de la cause et du but", exercise: "Exercice : choisir « parce que / car / grâce à » ou « pour / afin de + infinitif / afin que + subjonctif »." },
+      { id: "fr_2", subject: "الفرنسية", semester: "sem1", title: "Français [Semestre 1]: L'expression de la conséquence et de la condition", exercise: "Exercice : maîtriser « donc / c'est pourquoi » et les propositions conditionnelles avec « si »." },
+      { id: "fr_3", subject: "الفرنسية", semester: "sem1", title: "Français [Semestre 1]: Lecture et rédaction d'un récit / lettre", exercise: "Exercice : identifier les indices d'énonciation et structurer un texte clair." },
+      { id: "fr_4", subject: "الفرنسية", semester: "sem2", title: "Français [Semestre 2]: L'expression de l'opposition et de la concession", exercise: "Exercice régional : employer « mais / pourtant / bien que + subjonctif / malgré + nom »." },
+      { id: "fr_5", subject: "الفرنسية", semester: "sem2", title: "Français [Semestre 2]: Le discours rapporté et le texte argumentatif", exercise: "Exercice régional : transposer du discours direct au discours indirect et défendre une thèse." },
+
+      // --- الفيزياء (الدورة 1 والدورة 2) ---
+      { id: "ph_1", subject: "الفيزياء", semester: "sem1", title: "الفيزياء [الدورة 1]: الحركة والسكون والسرعة المتوسطة", exercise: "تمرين تطبيقي: حساب المسافة أو المدة أو السرعة وتحديد طبيعة الحركة (منتظمة، متسارعة، متباطئة)." },
+      { id: "ph_2", subject: "الفيزياء", semester: "sem1", title: "الفيزياء [الدورة 1]: التأثيرات الميكانيكية ومفهوم القوة", exercise: "تمرين تطبيقي: تمييز القوى المطبقة وتحديد مميزات القوة ووحدة قياسها (النيوتن N)." },
+      { id: "ph_3", subject: "الفيزياء", semester: "sem1", title: "الفيزياء [الدورة 1]: المواد والذرات والأيونات وتفاعلات بعض المواد مع المحاليل", exercise: "تمرين تطبيقي: التعرف على الأيونات الأحادية ومتعددة الذرات وتفاعلات الفلزات مع حمض الكلوريدريك." },
+      { id: "ph_4", subject: "الفيزياء", semester: "sem2", title: "الفيزياء [الدورة 2]: توازن جسم خاضع لقوتين والوزن والكتلة", exercise: "تمرين جهوي: تطبيق شروط التوازن وحساب الوزن P والكتلة m وشدة الثقالة g." },
+      { id: "ph_5", subject: "الفيزياء", semester: "sem2", title: "الفيزياء [الدورة 2]: المقاومة الكهربائية، القدرة والطاقة الكهربائية", exercise: "تمرين جهوي: توظيف قانون أوم، القدرة الكهربائية P = U.I، والطاقة E = P.t." },
+
+      // --- علوم الحياة والأرض SVT (الدورة 1 والدورة 2) ---
+      { id: "svt_1", subject: "SVT", semester: "sem1", title: "علوم الحياة والأرض SVT [الدورة 1]: الهضم والامتصاص المعوي والتربية الغذائية", exercise: "تمرين تطبيقي: تتبع مسار الأغذية، دور الأنزيمات، الخملات المعوية، والتوازن الغذائي." },
+      { id: "svt_2", subject: "SVT", semester: "sem1", title: "علوم الحياة والأرض SVT [الدورة 1]: الدم والدوران والتربية الغذائية المتوازنة", exercise: "تمرين تطبيقي: مكونات الدم، نقل الغازات التنفسية ومواد القيت، والوقاية من سوء التغذية." },
+      { id: "svt_3", subject: "SVT", semester: "sem1", title: "علوم الحياة والأرض SVT [الدورة 1]: الجهاز العصبي (التحسسية والحركة الإرادية والانعكاسية)", exercise: "تمرين تطبيقي: تحديد الباحات القشرية والعناصر المتدخلة في الانعكاس الشوكي ووقاية الجهاز العصبي." },
+      { id: "svt_4", subject: "SVT", semester: "sem2", title: "علوم الحياة والأرض SVT [الدورة 2]: النشاط العضلي الهيكلي والتبادلات الطاقية", exercise: "تمرين جهوي: مقارنة التنفس الخلوي والتخمر العضلي وتفسير الظواهر المرافقة للنشاط العضلي." },
+      { id: "svt_5", subject: "SVT", semester: "sem2", title: "علوم الحياة والأرض SVT [الدورة 2]: علم المناعة (الجراثيم، المناعة الطبيعية والنوعية)", exercise: "تمرين جهوي: التمييز بين الاستجابة الخلطية والخلوية والتلقيح والاستمصال واضطرابات الجهاز المناعي." },
+
+      // --- التربية الإسلامية (الدورة 1 والدورة 2) ---
+      { id: "isl_1", subject: "التربية الإسلامية", semester: "sem1", title: "التربية الإسلامية [الدورة 1]: الإيمان والغيب، الوفاء بالأمانة، والصلح", exercise: "تمرين تطبيقي: استثمار قيم الإيمان والوفاء بالأمانة وحل النزاعات بالصلح." },
+      { id: "isl_2", subject: "التربية الإسلامية", semester: "sem1", title: "التربية الإسلامية [الدورة 1]: الصيام والزكاة وحقوق النفس والبيئة", exercise: "تمرين تطبيقي: ضبط أحكام وحكم الصيام والزكاة وحقوق النفس والغير والبيئة." },
+      { id: "isl_3", subject: "التربية الإسلامية", semester: "sem2", title: "التربية الإسلامية [الدورة 2]: الأسرة، الزواج، الطلاق، ورعاية الأطفال", exercise: "تمرين جهوي: تحديد أحكام ومقاصد الأسرة وحقوق الزوجين والأطفال." },
+      { id: "isl_4", subject: "التربية الإسلامية", semester: "sem2", title: "التربية الإسلامية [الدورة 2]: العفو والتسامح والاجتهاد والتجديد", exercise: "تمرين جهوي: توظيف قيم العفو والتسامح والاجتهاد في معالجة القضايا المعاصرة." }
+    ];
+
+    const QUESTIONS = [
+      { id: 1, lessonId: "soc_h1", difficulty: "easy", question: "ما العامل الأساسي الذي ساهم في ازدهار الرأسمالية الأوروبية خلال القرن 19؟", options: ["الثورة الصناعية وتطور وسائل النقل وتعاظم دور الأبناك", "تراجع النشاط الصناعي والاعتماد على المقايضة", "إغلاق الأسواق الأوروبية أمام التجارة الخارجية", "إلغاء الملكية الخاصة في الدول الأوروبية"], answer: 0, explanation: "أدت الثورة الصناعية وتطور المواصلات والأبناك والشركات الكبرى إلى ازدهار الرأسمالية الأوروبية." },
+      { id: 2, lessonId: "soc_h2", difficulty: "medium", question: "تمرين تطبيقي: ما الهدف الرئيسي من عقد «مؤتمر برلين (1884 - 1885)»؟", options: ["تنظيم التنافس الاستعماري وتقاسم مناطق النفوذ في القارة الإفريقية", "إنهاء الحرب العالمية الأولى وتأسيس عصبة الأمم", "إلغاء الرسوم الجمركية بين دول أمريكا اللاتينية", "إعلان استقلال المستعمرات الإفريقية فوراً"], answer: 0, explanation: "نظم مؤتمر برلين قواعد تقسيم النفوذ الاستعماري في إفريقيا لتفادي الصدام المباشر بين القوى الأوروبية." },
+      { id: 3, lessonId: "soc_h3", difficulty: "medium", question: "تمرين تطبيقي: أي من الأحداث التالية يُعد من مظاهر الضغط العسكري على المغرب في القرن 19؟", options: ["معركة إيسلي (1844) وحرب تطوان (1859 - 1860)", "تقديم وثيقة المطالبة بالاستقلال سنة 1944", "تنظيم المسيرة الخضراء سنة 1975", "معركة وادي المخازن سنة 1578"], answer: 0, explanation: "شكلت معركة إيسلي وحرب تطوان ضغوطاً عسكرية مباشرة فرضت معاهدات وشروطاً على المغرب." },
+      { id: 4, lessonId: "soc_h4", difficulty: "medium", question: "تمرين تطبيقي: ما السبب المباشر لاندلاع الحرب العالمية الأولى سنة 1914؟", options: ["اغتيال ولي عهد النمسا في سراييفو", "غزو ألمانيا لبولونيا سنة 1939", "انهيار بورصة وول ستريت بنيويورك", "توقيع معاهدة فرساي"], answer: 0, explanation: "شكل اغتيال ولي عهد النمسا في يونيو 1914 الشرارة المباشرة لاندلاع الحرب العالمية الأولى." },
+      { id: 5, lessonId: "soc_h5", difficulty: "hard", question: "تمرين تطبيقي: أين انطلقت أزمة 1929 الاقتصادية الكبرى وكيف انتشرت؟", options: ["انطلقت من بورصة وول ستريت بنيويورك وانتقلت إلى الأبناك والصناعة والفلاحة ثم إلى المستعمرات", "انطلقت من طوكيو واقتصرت على قطاع الصيد البحري", "بدأت سنة 1945 بعد نهاية الحرب العالمية الثانية", "أدت إلى إلغاء البنوك المركزية في العالم"], answer: 0, explanation: "بدأت الأزمة بانهيار أسعار الأسهم في وول ستريت في أكتوبر 1929 وامتدت إلى مختلف القطاعات والدول." },
+      { id: 6, lessonId: "soc_h6", difficulty: "hard", question: "تمرين جهوي: من أبرز الأنظمة الديكتاتورية التي برزت في أوروبا بين الحربين العالميتين:", options: ["النظام النازي بألمانيا والنظام الفاشي بإيطاليا", "النظام الجمهوري الفيدرالي بسويسرا", "النظام الملكي الدستوري بالسويد", "النظام البرلماني بكندا"], answer: 0, explanation: "تميزت النازية والفاشية بالحزب الوحيد، تقديس الزعيم، التوسع الخارجي، وقمع المعارضة." },
+      { id: 7, lessonId: "soc_h7", difficulty: "medium", question: "تمرين جهوي: متى تم توقيع معاهدة الحماية على المغرب؟", options: ["30 مارس 1912 بفاس", "18 نونبر 1956", "11 يناير 1944", "6 نونبر 1975"], answer: 0, explanation: "وقعت معاهدة الحماية في 30 مارس 1912 وفرضت نظام الحماية الفرنسية والإسبانية على المغرب." },
+      { id: 8, lessonId: "soc_h8", difficulty: "medium", question: "تمرين جهوي: من أبرز معارك المقاومة المسلحة المغربية ضد الاستعمار:", options: ["معركة الهري (1914)، أنوال (1921)، وبوكافر (1933)", "معركة الزلاقة (1086)", "معركة حطين (1187)", "معركة قادس (711)"], answer: 0, explanation: "قاوم المغاربة الاحتلال الفرنسي والإسباني في الجبال والسهول والبادية قبل تبلور العمل السياسي الوطني." },
+      { id: 9, lessonId: "soc_h9", difficulty: "medium", question: "تمرين جهوي: ما القرار الأممي الذي نص على تقسيم فلسطين سنة 1947؟", options: ["قرار الجمعية العامة للأمم المتحدة رقم 181", "معاهدة سايكس بيكو سنة 1916", "ميثاق الجامعة العربية سنة 1945", "اتفاقية مدريد سنة 1975"], answer: 0, explanation: "أصدرت الجمعية العامة للأمم المتحدة قرار التقسيم رقم 181 في نونبر 1947." },
+      { id: 10, lessonId: "soc_h10", difficulty: "easy", question: "من أبرز أوراش بناء الدولة المغربية الحديثة بعد الاستقلال:", options: ["إصدار القوانين، بناء المؤسسات، إصلاح التعليم والقضاء، وتطوير الاقتصاد والبنيات التحتية", "إلغاء التعليم العمومي", "تعطيل المؤسسات التشريعية والقضائية", "عزل المغرب عن المحيط الدولي"], answer: 0, explanation: "عمل المغرب بعد الاستقلال على ترسيخ سيادته وبناء مؤسساته الحديثة وتنمية اقتصاده ومجتمعه." },
+      { id: 11, lessonId: "soc_g1", difficulty: "easy", question: "يتكون المغرب العربي من خمس دول تشترك في:", options: ["الدين الإسلامي، اللغة العربية، التاريخ المشترك، الروابط الثقافية والمصير المشترك", "تشابه التضاريس والمناخ في كل نقطة دون تنوع", "العزلة التامة عن البحر الأبيض المتوسط والمحيط الأطلسي", "اعتماد عملة واحدة منذ القرن 18"], answer: 0, explanation: "تجمع بلدان المغرب العربي الخمسة أسس تاريخية وحضارية وثقافية متينة إلى جانب تنوعها الطبيعي والبشري." },
+      { id: 12, lessonId: "soc_g2", difficulty: "medium", question: "تمرين تطبيقي: ما هو تعريف «التكامل الاقتصادي» بين دول المغرب العربي؟", options: ["تعاون وتنسيق الدول الخمس لاستثمار تنوع مواردها وتبادل السلع والخبرات لتحقيق منفعة مشتركة", "إغلاق الحدود البرية والبحرية لحماية الأسواق الوطنية", "اقتصار التبادل التجاري على الدول الأوروبية فقط", "منع تبادل الخبرات العلمية والفلاحية"], answer: 0, explanation: "يقوم التكامل الاقتصادي على استثمار تكامل المؤهلات وتحقيق المنفعة المشتركة بين دول التكتل." },
+      { id: 13, lessonId: "soc_g3", difficulty: "medium", question: "تمرين تطبيقي: لماذا يُعد «اتحاد المغرب العربي» خياراً استراتيجياً للتكتل الإقليمي؟", options: ["لأنه يقوي القدرة التفاوضية للدول الخمس ويوسع السوق المشتركة ويحقق التنمية والاستقرار", "لأنه يقطع العلاقات الاقتصادية مع باقي التكتلات العالمية", "لأنه يلغي هوية كل بلد مغاربي", "لأنه يقتصر على النشاط السياحي فقط"], answer: 0, explanation: "يمثل التكتل الإقليمي رافعة للتنمية الاقتصادية والاجتماعية وتعزيز المكانة الدولية للمنطقة." },
+      { id: 14, lessonId: "soc_g4", difficulty: "medium", question: "تمرين تطبيقي: بماذا يرتبط «التحول الاقتصادي في روسيا»؟", options: ["بالانتقال من النظام الاشتراكي الموجه نحو اقتصاد السوق والانفتاح الاقتصادي", "بالاعتماد على الصيد البحري فقط", "بتقلص مساحة الأراضي الروسية إلى النصف", "بإغلاق كل المناجم ومصادر الطاقة"], answer: 0, explanation: "شهدت روسيا تحولات عميقة نحو اقتصاد السوق مع احتفاظها بثروات طاقية ومعدنية ومجالية ضخمة." },
+      { id: 15, lessonId: "soc_g5", difficulty: "medium", question: "تمرين تطبيقي: ما الذي يفسر قوة اليابان التجارية رغم قلة الموارد الطبيعية؟", options: ["تأهيل العنصر البشري، الابتكار التكنولوجي، جودة المنتوجات، والانفتاح على الأسواق العالمية", "وفرة النفط والغاز بكميات تفوق حاجيات العالم", "اعتمادها الكلي على الفلاحة التقليدية", "منع استيراد المواد الأولية"], answer: 0, explanation: "استثمرت اليابان في التكنولوجيا والبحث العلمي والرأسمال البشري لتصبح قوة صناعية وتجارية كبرى." },
+      { id: 16, lessonId: "soc_g6", difficulty: "hard", question: "تمرين جهوي: بماذا تتميز الفلاحة في الولايات المتحدة الأمريكية؟", options: ["ضخامة الإنتاج وتنوعه، الاعتماد على التكنولوجيا والبحث العلمي، والاندماج مع الصناعة والتجارة (الأكروبيزنيس)", "الاعتماد على الأدوات التقليدية وقلة المساحات المزروعة", "الاقتصار على زراعة محصول واحد للاستهلاك المحلي", "ضعف المردودية الفلاحية بسبب غياب السهول"], answer: 0, explanation: "تعتمد الفلاحة الأمريكية على التخصص المجالي، المكننة المتطورة، والاندماج ضمن نظام الأكروبيزنيس." },
+      { id: 17, lessonId: "soc_g7", difficulty: "hard", question: "تمرين جهوي: من أبرز عوامل قوة «الاتحاد الأوروبي» الاقتصادية:", options: ["السوق الموحدة، العملة الموحدة (الأورو)، السياسات المشتركة، وتكامل اقتصادات الدول الأعضاء", "غياب التبادل التجاري بين دول الاتحاد", "تراجع المبادلات التجارية الخارجية كلياً", "اعتماد اقتصاد ريعي يقتصر على مادة واحدة"], answer: 0, explanation: "حقق الاتحاد الأوروبي اندماجاً اقتصادياً ومؤسساتياً جعله قطباً اقتصادياً وتجارياً عالمياً." },
+      { id: 18, lessonId: "soc_g8", difficulty: "hard", question: "تمرين جهوي: من أبرز مظاهر صعود الصين كقوة اقتصادية:", options: ["تنوع وتضخم الإنتاج الصناعي والفلاحي، جذب الاستثمارات، وتوسع المبادلات التجارية العالمية", "الاعتماد على الحرف اليدوية فقط", "عزلة اقتصادية تامة عن التجارة الدولية", "انعدام الموانئ والمناطق الصناعية"], answer: 0, explanation: "تحولت الصين إلى مصنع العالم بفضل الإصلاحات الاقتصادية، اليد العاملة، البنيات التحتية، والانفتاح التجاري." },
+      { id: 19, lessonId: "soc_g9", difficulty: "medium", question: "تمرين جهوي: ما الذي يميز وضعية التنمية في «البرازيل»؟", options: ["نمو اقتصادي مهم مصحوب بتباينات اجتماعية ومجالية كبيرة بين المناطق", "تساوي الدخل بشكل كامل بين جميع السكان والمناطق", "غياب أي موارد طبيعية أو فلاحية", "انعدام النشاط الصناعي والخدماتي"], answer: 0, explanation: "تجمع البرازيل بين إمكانات اقتصادية كبيرة وتفاوتات مجالية واجتماعية واضحة." },
+      { id: 20, lessonId: "soc_g10", difficulty: "medium", question: "تمرين جهوي: اعتمدت «كوريا الجنوبية» في نهضتها الاقتصادية أساساً على:", options: ["الصناعات العالية التكنولوجيا، التعليم والتكوين، وتوجيه الإنتاج نحو التصدير", "الاعتماد على الرعي البدوي فقط", "إغلاق السوق أمام التكنولوجيا الحديثة", "تقليص الاستثمار في البحث العلمي"], answer: 0, explanation: "ركزت كوريا الجنوبية على التحديث الصناعي والتكنولوجي والتصدير لتحقيق نمو سريع." },
+      { id: 21, lessonId: "soc_g11", difficulty: "hard", question: "تمرين جهوي: بماذا توصف وضعية «نيجيريا» اقتصادياً وتنموياً؟", options: ["غنى مهم بالموارد الطبيعية (خاصة النفط والفلاحة) يقابله ضعف في مؤشرات التنمية البشرية وتباينات اجتماعية", "أعلى مؤشر للتنمية البشرية في العالم", "غياب تام للثروات الطبيعية والمائية", "اقتصاد يعتمد على الخدمات الرقمية فقط"], answer: 0, explanation: "تعاني نيجيريا من مفارقة بين توفرها على موارد طبيعية كبيرة وضعف توزيع عائداتها على التنمية الاجتماعية." },
+      { id: 22, lessonId: "soc_c_1", difficulty: "easy", question: "تُعد «المشاركة» في الحياة العامة والمؤسساتية بالنسبة للمواطن:", options: ["حقاً يكفله القانون وواجباً وطنياً ومدنياً في الآن نفسه", "مجرد نشاط اختياري لا يرتبط بالمسؤولية", "مقتصرة على فئة عمرية واحدة دون غيرها", "تقتصر على قراءة الأخبار فقط"], answer: 0, explanation: "المواطنة الفاعلة تجمع بين ممارسة الحقوق والالتزام بالواجبات لخدمة الصالح العام." },
+      { id: 23, lessonId: "soc_c_2", difficulty: "medium", question: "تمرين تطبيقي: ما أهمية انتخاب ممثلي التلاميذ في مجالس المؤسسة التعليمية؟", options: ["ترسيخ الممارسة الديمقراطية، التعبير عن انشغالات التلاميذ، والمشاركة في الحياة المدرسية", "تعطيل الدراسة داخل الأقسام", "اتخاذ القرارات الإدارية دون قانون", "إلغاء دور الأطر التربوية والإدارية"], answer: 0, explanation: "يمثل انتخاب ممثلي التلاميذ مدرسة حقيقية للديمقراطية والمشاركة والمسؤولية داخل المؤسسة." },
+      { id: 24, lessonId: "soc_c_3", difficulty: "easy", question: "ما تعريف «المبادرة الوطنية للتنمية البشرية (INDH)»؟", options: ["ورش ملكي أُطلق سنة 2005 لمحاربة الفقر والهشاشة والإقصاء الاجتماعي ودعم المشاريع المدرة للدخل", "برنامج خاص بتطوير شبكة السكك الحديدية فقط", "اتفاقية تجارية لتخفيض الرسوم الجمركية", "مؤسسة مالية لإقراض الشركات الكبرى فقط"], answer: 0, explanation: "تستهدف المبادرة الوطنية للتنمية البشرية تحسين ظروف عيش الفئات الهشة وتعزيز الإدماج الاجتماعي." },
+      { id: 25, lessonId: "soc_c_4", difficulty: "medium", question: "تمرين تطبيقي: لماذا تُعتمد «المقاربة التشاركية» في معالجة المشاكل الاجتماعية؟", options: ["لإشراك مختلف الفاعلين (السلطات، الجماعات، المجتمع المدني، والسكان) في التشخيص والحل والتتبع", "لاحتكار القرار من طرف جهة واحدة دون استشارة", "لتأجيل الحلول إلى أجل غير مسمى", "لتجاهل حاجيات السكان المعنيين"], answer: 0, explanation: "تضمن المقاربة التشاركية نجاعة التدخلات وواقعيتها واستدامتها." },
+      { id: 26, lessonId: "soc_c_5", difficulty: "easy", question: "من أبرز سبل الحفاظ على «التراث» الوطني والإنساني:", options: ["جرده وتوثيقه، ترميمه وصيانته، والتعريف به وتوعية الأجيال بأهميته", "إهماله وتعريضه للتخريب أو الضياع", "منع الباحثين والزوار من التعرف على قيمته الثقافية", "هدم المعالم التاريخية لبناء إسمنت عشوائي"], answer: 0, explanation: "الحفاظ على التراث مسؤولية مشتركة تجمع بين الصيانة المادية والتثمين الثقافي والتربوي." },
+      { id: 27, lessonId: "soc_c_6", difficulty: "medium", question: "تمرين جهوي: من الإجراءات العملية للحفاظ على «الموارد الطبيعية»:", options: ["ترشيد استهلاك الماء والطاقة، حماية الغابة والتربة، ومحاربة التلوث والتصحر", "الإفراط في استنزاف الفرشة المائية دون مراقبة", "قطع الأشجار دون تشجير أو حماية", "إلقاء النفايات السامة في المجاري المائية"], answer: 0, explanation: "يتطلب التدبير المستدام للموارد الطبيعية ترشيد الاستعمال وحماية الأوساط البيئية." },
+      { id: 28, lessonId: "soc_c_7", difficulty: "medium", question: "تمرين جهوي: يساهم «حوار الأديان» في ترسيخ:", options: ["التفاهم المتبادل، نبذ التعصب والكراهية، والتعايش السلمي بين الشعوب", "الفرقة والصراع الديني", "إقصاء الآخر المختلف في العقيدة", "نشر الأحكام المسبقة"], answer: 0, explanation: "يعزز حوار الأديان القيم الإنسانية المشتركة ويدعم السلم والتعايش." },
+      { id: 29, lessonId: "soc_c_8", difficulty: "medium", question: "تمرين جهوي: تتجلى مساهمة المغرب في دعم «السلم العالمي» في:", options: ["المشاركة في قوات حفظ السلام الأممية، دعم الحلول السلمية للنزاعات، والمساعدات الإنسانية", "تأجيج النزاعات المسلحة في المنطقة", "رفض التعاون الدولي والإنساني", "خرق المواثيق الدولية"], answer: 0, explanation: "يعتمد المغرب نهجاً دبلوماسياً وإنسانياً يقوم على الحوار والسلم والتضامن الدولي." },
+      { id: 30, lessonId: "soc_c_9", difficulty: "hard", question: "تمرين جهوي: ما المقصود بـ «تخليق الحياة العامة والمرفق العمومي»؟", options: ["ترسيخ قيم النزاهة والشفافية وربط المسؤولية بالمحاسبة ومحاربة الفساد والرشوة", "تسهيل المحسوبية والزبونية في قضاء المصالح", "إخفاء المعلومات عن المواطنين", "تغليب المصلحة الخاصة على المصلحة العامة"], answer: 0, explanation: "يرتقي تخليق المرفق العمومي بجودة الخدمات ويعزز ثقة المواطن في المؤسسات." },
+      { id: 31, lessonId: "ar_1", difficulty: "easy", question: "كيف يُصاغ «اسم الفاعل» من الفعل الثلاثي الصحيح (مثل: كَتَبَ)؟", options: ["على وزن «فاعِل» (كاتِب)", "على وزن «مَفْعول» (مَكتوب)", "على وزن «فَعّال» (كَتّاب)", "على وزن «مِفْعال» (مِكْتاب)"], answer: 0, explanation: "يُصاغ اسم الفاعل من الفعل الثلاثي على وزن «فاعل»، ومن غير الثلاثي على وزن مضارعه مع إبدال حرف المضارعة ميماً مضمومة وكسر ما قبل الآخر." },
+      { id: 32, lessonId: "ar_2", difficulty: "medium", question: "تمرين لغوي: أي كلمة من الكلمات التالية تُعد «صيغة مبالغة» على وزن «فَعّال»؟", options: ["صَبّار", "مِفتاح", "مَكتَب", "مَسموع"], answer: 0, explanation: "«صَبّار» صيغة مبالغة على وزن «فَعّال» تدل على كثرة الصبر." },
+      { id: 33, lessonId: "ar_3", difficulty: "medium", question: "تمرين لغوي: ما وزن اسم الآلة في كلمة «مِفتاح»؟", options: ["مِفْعال", "مَفْعَل", "فَعِيل", "مَفْعول"], answer: 0, explanation: "«مِفتاح» على وزن «مِفْعال» وهو من أوزان اسم الآلة القياسية." },
+      { id: 34, lessonId: "ar_4", difficulty: "easy", question: "بماذا يتميز «أسلوب السيرة الذاتية»؟", options: ["بحكي الكاتب عن تجربة من حياته مستعملاً ضمير المتكلم غالباً", "بحكي قصة خيالية عن حيوانات ناطقة فقط", "بالاعتماد على الجداول الإحصائية فقط", "بالاقتصار على تعريف المصطلحات العلمية"], answer: 0, explanation: "تتمحور السيرة الذاتية حول حياة الكاتب وتجاربه وذكرياته بضمير المتكلم." },
+      { id: 35, lessonId: "ar_5", difficulty: "medium", question: "تمرين جهوي: ما إعراب الاسم الواقع بعد «يا» النداء في قولنا: «يا تلميذُ، اجتهد»؟", options: ["منادى نكرة مقصودة مبني على الضم في محل نصب", "منادى مضاف منصوب بالفتحة", "مبتدأ مرفوع بالضمة", "فاعل مرفوع بالضمة"], answer: 0, explanation: "المنادى النكرة المقصودة المفرد يُبنى على الضم في محل نصب." },
+      { id: 36, lessonId: "ar_6", difficulty: "hard", question: "تمرين جهوي: ما حكم المستثنى بـ «إلا» في الكلام التام المنفي؟", options: ["يجوز نصبه على الاستثناء أو إعرابه بدلاً تابعاً للمستثنى منه", "يجب نصبه على الاستثناء فقط", "يُعرب حسب موقعه في الجملة فقط", "يجب جره بالإضافة دائماً"], answer: 0, explanation: "في الكلام التام المنفي يجوز النصب على الاستثناء أو الإتباع على البدلية." },
+      { id: 37, lessonId: "ar_7", difficulty: "hard", question: "تمرين جهوي: ما وظيفة «الأدلة والحجج» في النص الحجاجي؟", options: ["إقناع المتلقي بصحة الأطروحة وتفنيد الرأي المخالف", "تأجيل ذكر الفكرة الرئيسية إلى ما لا نهاية", "حذف عناصر المقدمة والخاتمة", "الاعتماد على الغموض اللغوي"], answer: 0, explanation: "تدعم الحجج والأمثلة الأطروحة وتقوي إقناع القارئ." },
+      { id: 38, lessonId: "fr_1", difficulty: "easy", question: "Quelle locution exprime le « but » suivie de l'infinitif quand le sujet est le même ?", options: ["afin de / pour", "parce que / car", "donc / par conséquent", "bien que / quoique"], answer: 0, explanation: "On utilise « pour » ou « afin de » + infinitif pour exprimer un but." },
+      { id: 39, lessonId: "fr_2", difficulty: "medium", question: "Exercice : Complétez : « Si j'avais plus de temps, je ___ plus de livres. »", options: ["lirais (conditionnel présent)", "lirai (futur simple)", "lisais (imparfait)", "suis allé"], answer: 0, explanation: "« Si + imparfait » entraîne le « conditionnel présent »." },
+      { id: 40, lessonId: "fr_3", difficulty: "easy", question: "À quoi sert un « connecteur logique » dans un texte ?", options: ["À organiser les idées et assurer la cohérence du texte", "À supprimer les verbes conjugués", "À remplacer tous les noms propres", "À écrire uniquement des chiffres"], answer: 0, explanation: "Les connecteurs logiques structurent le raisonnement et relient les idées." },
+      { id: 41, lessonId: "fr_4", difficulty: "hard", question: "Exercice régional : Quelle locution exprime la « concession » suivie du subjonctif ?", options: ["bien que / quoique", "parce que", "ainsi", "grâce à"], answer: 0, explanation: "« Bien que » et « quoique » introduisent une concession et se construisent avec le subjonctif." },
+      { id: 42, lessonId: "fr_5", difficulty: "medium", question: "Exercice régional : Au discours indirect, « Il dit : \"Je travaille sérieusement\" » devient :", options: ["Il dit qu'il travaille sérieusement.", "Il dit que tu travailles sérieusement.", "Il dit qu'il travaillait sérieusement hier.", "Il dit si je travaille sérieusement."], answer: 0, explanation: "Le verbe introducteur étant au présent (« dit »), le temps de la subordonnée reste au présent et le pronom s'adapte (« il »)." },
+      { id: 43, lessonId: "ph_1", difficulty: "medium", question: "تمرين تطبيقي: قطعت سيارة مسافة d = 120 km خلال مدة t = 2 h. ما سرعتها المتوسطة؟", options: ["60 km/h", "240 km/h", "0,016 km/h", "122 km/h"], answer: 0, explanation: "V = d / t = 120 / 2 = 60 km/h." },
+      { id: 44, lessonId: "ph_2", difficulty: "easy", question: "ما هي الوحدة العالمية لقياس شدة القوة في النظام الدولي؟", options: ["النيوتن (N)", "الكيلوغرام (kg)", "الفولت (V)", "الأمبير (A)"], answer: 0, explanation: "تقاس شدة القوة بواسطة الدينامومتر ووحدتها العالمية هي النيوتن (N)." },
+      { id: 45, lessonId: "ph_3", difficulty: "medium", question: "تمرين تطبيقي: ما الغاز الذي يتصاعد عند تفاعل الحديد مع محلول حمض الكلوريدريك؟", options: ["غاز ثنائي الهيدروجين (H₂) الذي يفرقع بلهب", "غاز ثنائي الأكسجين (O₂)", "غاز ثنائي أكسيد الكربون (CO₂)", "غاز ثنائي الأزوت (N₂)"], answer: 0, explanation: "يتفاعل الحديد مع أيونات الهيدروجين H⁺ محرراً غاز ثنائي الهيدروجين H₂." },
+      { id: 46, lessonId: "ph_4", difficulty: "hard", question: "تمرين جهوي: جسم صلب كتلته m = 5 kg. احسب شدة وزنه P علماً أن g = 10 N/kg.", options: ["P = 50 N", "P = 0,5 N", "P = 15 N", "P = 2 N"], answer: 0, explanation: "P = m × g = 5 × 10 = 50 N." },
+      { id: 47, lessonId: "ph_5", difficulty: "hard", question: "تمرين جهوي: مكواة قدرتها الكهربائية P = 1,5 kW اشتغلت لمدة t = 2 h. ما الطاقة الكهربائية المستهلكة E؟", options: ["E = 3 kWh", "E = 0,75 kWh", "E = 3,5 kWh", "E = 15 kWh"], answer: 0, explanation: "E = P × t = 1,5 kW × 2 h = 3 kWh." },
+      { id: 48, lessonId: "svt_1", difficulty: "easy", question: "أين يحدث «الامتصاص المعوي» لمواد القيت؟", options: ["على مستوى الخملات المعوية في المعي الدقيق", "على مستوى المعدة فقط", "في القصبات الهوائية للرئة", "في تجويف الفم"], answer: 0, explanation: "تعبر مواد القيت نحو الدم واللمف عبر الخملات المعوية في المعي الدقيق." },
+      { id: 49, lessonId: "svt_2", difficulty: "medium", question: "تمرين تطبيقي: ما المرض الناتج عن نقص حاد في البروتيدات عند الطفل؟", options: ["الكواشيوركور (Kwashiorkor)", "السكري من النوع الأول", "الربو التحسسي", "التهاب السحايا"], answer: 0, explanation: "يرتبط مرض الكواشيوركور أساساً بعوز البروتيدات في التغذية." },
+      { id: 50, lessonId: "svt_3", difficulty: "easy", question: "ما هي العناصر الأساسية التي يتدخل فيها «الانعكاس الشوكي»؟", options: ["مستقبل حسي، ليف عصبي حسي، نخاع شوكي، ليف عصبي حركي، ومستجيب حركي (عضلة)", "الدماغ والعين فقط دون نخاع شوكي", "القلب والرئتان فقط", "المعدة والكبد"], answer: 0, explanation: "الانعكاس الشوكي حركة لا إرادية يكون فيها النخاع الشوكي مركزاً عصبياً." },
+      { id: 51, lessonId: "svt_4", difficulty: "medium", question: "تمرين جهوي: بماذا يتميز «التنفس الخلوي» مقارنة بالتخمر عند العضلة؟", options: ["يستعمل ثنائي الأكسجين (O₂) ويهدم مادة القيت كلياً محرراً طاقة أكبر", "يتم في غياب الأكسجين كلياً ويعطي طاقة ضئيلة فقط", "لا يطرح ثنائي أكسيد الكربون أبداً", "يحدث في الخلايا الميتة فقط"], answer: 0, explanation: "الهدم الكلي للغلوكوز بوجود O₂ ينتج طاقة أكبر من الهدم الجزئي اللاهوائي." },
+      { id: 52, lessonId: "svt_5", difficulty: "hard", question: "تمرين جهوي: ما اسم الخلايا المناعية المسؤولة عن إنتاج «مضادات الأجسام»؟", options: ["اللمفاويات B (بعد تحولها إلى بلزميات)", "الكريات الحمراء", "الصفائح الدموية", "الخلايا العصبية"], answer: 0, explanation: "تتدخل اللمفاويات B بإنتاج مضادات أجسام نوعية في الاستجابة المناعية الخلطية." },
+      { id: 53, lessonId: "isl_1", difficulty: "easy", question: "ما معنى «الوفاء بالأمانة» في الإسلام؟", options: ["أداء الحقوق والحفاظ على الودائع والأسرار والقيام بالمسؤوليات بإخلاص", "حفظ المال دون رده لصاحبه", "الاقتصار على حفظ الأمانات المادية فقط", "تأجيل أداء الحقوق دون عذر"], answer: 0, explanation: "الأمانة تشمل أمانة التكليف والعبادة والودائع وحفظ الأسرار وحقوق الناس." },
+      { id: 54, lessonId: "isl_2", difficulty: "medium", question: "تمرين تطبيقي: ما الحكمة من تشريع «الزكاة» في الإسلام؟", options: ["تطهير النفس والمال، ومواساة الفقراء والمحتاجين، وتحقيق التكافل الاجتماعي", "تقليل الثروة دون نفع للفقراء", "فرض ضريبة على الفقراء فقط", "منع الاستثمار في المشاريع النافعة"], answer: 0, explanation: "تجمع الزكاة بين التزكية والتضامن والتكافل الاجتماعي." },
+      { id: 55, lessonId: "isl_3", difficulty: "medium", question: "تمرين جهوي: ما المقصد الأساسي من «الأسرة» في المنظور الإسلامي؟", options: ["تحقيق السكن والمودة والرحمة، وتربية الأبناء تربية صالحة، وبناء مجتمع متماسك", "الربح المادي المجرد فقط", "الانعزال التام عن محيط الأقارب والمجتمع", "إهمال حقوق الزوجين والأبناء"], answer: 0, explanation: "تقوم الأسرة على المودة والرحمة وحسن العشرة وتربية الأجيال على القيم." },
+      { id: 56, lessonId: "isl_4", difficulty: "medium", question: "تمرين جهوي: كيف يساهم «العفو والتسامح» في بناء السلم المجتمعي؟", options: ["يطفئ الأحقاد ويقوي الروابط الإنسانية وينشر ثقافة الحوار والاعتدال", "يُضعف كرامة الإنسان ويُشجع على الظلم", "يؤدي إلى انتشار الفوضى", "يمنع التعايش بين الناس"], answer: 0, explanation: "العفو والتسامح يعززان التلاحم والوئام والسلم في المجتمع." }
+    ];
+
+    const OPTION_LABELS = ["أ", "ب", "ج", "د"];
+    const DIFFICULTY_LABELS = {
+      easy: { text: "سهل", badge: "bg-emerald-100 text-emerald-800" },
+      medium: { text: "متوسط", badge: "bg-sky-100 text-sky-800" },
+      hard: { text: "صعب / جهوي", badge: "bg-rose-100 text-rose-800" }
+    };
+
+    // =========================================================================
+    // 2. APPLICATION STATE & STEP NAVIGATION
+    // =========================================================================
+    let currentStep = 1;
+    let selectedStage = "continuous";
+    let selectedSubject = "الاجتماعيات";
+    let selectedLessonIds = new Set(LESSONS.map((l) => l.id));
+    let activeQuestions = [];
+    let currentIndex = 0;
+    let userAnswers = {};
+    let streak = 0;
+    let isReviewingMistakes = false;
+
+    function loadBestScore() {
+      try {
+        const saved = localStorage.getItem("omar_jabiri_irfan_best_pct");
+        if (saved) {
+          document.getElementById("stat-best-score").textContent = `${saved}%`;
+        }
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+    }
+
+    function saveBestScore(pct) {
+      try {
+        const prev = Number(localStorage.getItem("omar_jabiri_irfan_best_pct") || "0");
+        if (pct > prev) {
+          localStorage.setItem("omar_jabiri_irfan_best_pct", String(pct));
+          document.getElementById("stat-best-score").textContent = `${pct}%`;
+        }
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+    }
+
+    function updateBannerBreadcrumb() {
+      const stageLabel = STAGES[selectedStage].label;
+      const breadEl = document.getElementById("banner-breadcrumb-stage");
+      const summaryEl = document.getElementById("banner-selection-summary");
+
+      if (currentStep === 1) {
+        breadEl.textContent = "الصفحة الأولى: المحطة التقويمية";
+        summaryEl.textContent = "اختر المحطة التقويمية للبدء";
+      } else if (currentStep === 2) {
+        breadEl.textContent = `الخطوة الثانية: ${stageLabel}`;
+        summaryEl.textContent = `المحطة: ${stageLabel} • اختر المادة`;
+      } else if (currentStep === 3) {
+        breadEl.textContent = `الخطوة الثالثة: ${stageLabel} • ${selectedSubject}`;
+        summaryEl.textContent = `المحطة: ${stageLabel} • المادة: ${selectedSubject}`;
+      }
+    }
+
+    function showSection(sectionId) {
+      const sections = [
+        "step1-stage-view",
+        "step2-subject-view",
+        "step3-lessons-view",
+        "quiz-view",
+        "summary-view"
+      ];
+      sections.forEach((id) => {
+        document.getElementById(id).classList.toggle("hidden", id !== sectionId);
+      });
+      updateBannerBreadcrumb();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function goToStep1() {
+      currentStep = 1;
+      renderStageCards();
+      updateSetupSummary();
+      showSection("step1-stage-view");
+    }
+
+    function chooseStageAndGoStep2(stageId) {
+      selectedStage = stageId;
+      currentStep = 2;
+      document.getElementById("step2-stage-badge").textContent = STAGES[selectedStage].label;
+      renderStageCards();
+      renderSubjectsGrid();
+      updateSetupSummary();
+      showSection("step2-subject-view");
+    }
+
+    function goToStep2() {
+      currentStep = 2;
+      document.getElementById("step2-stage-badge").textContent = STAGES[selectedStage].label;
+      renderSubjectsGrid();
+      updateSetupSummary();
+      showSection("step2-subject-view");
+    }
+
+    function chooseSubjectAndGoStep3(subjectName) {
+      selectedSubject = subjectName;
+      currentStep = 3;
+      document.getElementById("step3-stage-badge").textContent = STAGES[selectedStage].label;
+      document.getElementById("current-subject-label").textContent = selectedSubject;
+      document.getElementById("setup-alert").classList.add("hidden");
+      renderLessonsGrid();
+      updateSetupSummary();
+      showSection("step3-lessons-view");
+    }
+
+    function goToStep3() {
+      currentStep = 3;
+      document.getElementById("step3-stage-badge").textContent = STAGES[selectedStage].label;
+      document.getElementById("current-subject-label").textContent = selectedSubject;
+      document.getElementById("setup-alert").classList.add("hidden");
+      renderLessonsGrid();
+      updateSetupSummary();
+      showSection("step3-lessons-view");
+    }
+
+    // =========================================================================
+    // 3. LESSONS & EXERCISES RENDERING
+    // =========================================================================
+    function getSubjectLessonsForCurrentSemester() {
+      const semFilter = document.getElementById("semester-filter").value;
+      return LESSONS.filter(
+        (l) =>
+          l.subject === selectedSubject &&
+          (semFilter === "all" || l.semester === semFilter)
+      );
+    }
+
+    function getQuestionCountForLesson(lessonId) {
+      const diff = document.getElementById("difficulty-select").value;
+      return QUESTIONS.filter(
+        (q) => q.lessonId === lessonId && (diff === "all" || q.difficulty === diff)
+      ).length;
+    }
+
+    function renderStageCards() {
+      document.querySelectorAll(".stage-card").forEach((card) => {
+        const stg = card.getAttribute("data-stage");
+        const isActive = stg === selectedStage;
+        card.className = `stage-card text-right p-5 sm:p-6 rounded-3xl border-2 transition cursor-pointer flex flex-col justify-between gap-4 hover:shadow-md ${
+          isActive
+            ? "border-emerald-600 bg-emerald-50/70 ring-2 ring-emerald-500/15"
+            : "border-slate-200 bg-slate-50/40 hover:border-emerald-300 hover:bg-white"
+        }`;
+        const check = card.querySelector(".stage-check");
+        check.className = `stage-check w-7 h-7 rounded-full flex items-center justify-center text-xs font-black ${
+          isActive ? "bg-emerald-600 text-white" : "bg-slate-200 text-slate-600"
+        }`;
+      });
+    }
+
+    function renderSubjectsGrid() {
+      const grid = document.getElementById("subjects-grid");
+      grid.innerHTML = "";
+      const diff = document.getElementById("difficulty-select").value;
+
+      SUBJECTS.forEach((subj) => {
+        const isSelected = subj.name === selectedSubject;
+        const subjLessons = LESSONS.filter((l) => l.subject === subj.name);
+        const subjQuestionsCount = QUESTIONS.filter(
+          (q) =>
+            subjLessons.some((l) => l.id === q.lessonId) &&
+            (diff === "all" || q.difficulty === diff)
+        ).length;
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.onclick = () => chooseSubjectAndGoStep3(subj.name);
+        btn.className = `text-right p-4 sm:p-5 rounded-3xl border-2 transition cursor-pointer flex flex-col justify-between gap-3 hover:shadow-md ${
+          isSelected
+            ? "border-emerald-600 bg-emerald-50/70"
+            : "border-slate-200 bg-white hover:border-emerald-300"
+        }`;
+
+        btn.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-2.5 py-0.5 rounded-lg text-[11px] font-extrabold ${subj.badge}">
+              ${subjLessons.length} درس (دورة 1 و 2)
+            </span>
+            <span class="text-xs font-black text-emerald-700">
+              ${subjQuestionsCount} تمرين
+            </span>
+          </div>
+          <div>
+            <div class="text-base sm:text-lg font-black text-slate-900">${subj.name}</div>
+            <div class="text-xs text-slate-500 mt-1 leading-relaxed">${subj.subtitle}</div>
+          </div>
+          <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs font-extrabold text-emerald-700">
+            <span>فتح الدروس والتمارين</span>
+            <span>←</span>
+          </div>
+        `;
+
+        grid.appendChild(btn);
+      });
+    }
+
+    function renderLessonsGrid() {
+      const grid = document.getElementById("lessons-grid");
+      grid.innerHTML = "";
+      const visibleLessons = getSubjectLessonsForCurrentSemester();
+
+      document.getElementById("lessons-count-caption").textContent =
+        `عدد الدروس الظاهرة: ${visibleLessons.length} درس في مادة ${selectedSubject}`;
+
+      visibleLessons.forEach((lesson) => {
+        const qCount = getQuestionCountForLesson(lesson.id);
+        const checked = selectedLessonIds.has(lesson.id);
+        const semLabel = lesson.semester === "sem1" ? "الدورة الأولى" : "الدورة الثانية";
+        const semBadgeClass =
+          lesson.semester === "sem1"
+            ? "bg-sky-100 text-sky-800"
+            : "bg-amber-100 text-amber-900";
+
+        const card = document.createElement("button");
+        card.type = "button";
+        card.onclick = () => toggleLesson(lesson.id);
+        card.className = `w-full text-right p-4 rounded-2xl border-2 transition flex items-start justify-between gap-3 cursor-pointer ${
+          checked
+            ? "border-emerald-500 bg-emerald-50/70"
+            : "border-slate-200 bg-white hover:border-slate-300"
+        }`;
+
+        card.innerHTML = `
+          <div class="space-y-1.5 min-w-0">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-extrabold ${semBadgeClass}">
+                ${semLabel}
+              </span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-extrabold ${qCount > 0 ? "bg-emerald-100 text-emerald-800" : "bg-slate-100 text-slate-500"}">
+                ${qCount} تمرين / سؤال
+              </span>
+            </div>
+            <div class="text-xs sm:text-sm font-black text-slate-900 leading-snug">
+              ${lesson.title}
+            </div>
+            <div class="text-[11px] text-slate-600 leading-relaxed">
+              ${lesson.exercise}
+            </div>
+          </div>
+          <span class="w-6 h-6 rounded-lg flex items-center justify-center text-xs font-black border shrink-0 mt-0.5 ${
+            checked
+              ? "bg-emerald-600 border-emerald-600 text-white"
+              : "bg-white border-slate-300 text-transparent"
+          }">
+            ✓
+          </span>
+        `;
+
+        grid.appendChild(card);
+      });
+    }
+
+    function toggleLesson(lessonId) {
+      if (selectedLessonIds.has(lessonId)) {
+        selectedLessonIds.delete(lessonId);
+      } else {
+        selectedLessonIds.add(lessonId);
+      }
+      document.getElementById("setup-alert").classList.add("hidden");
+      renderLessonsGrid();
+      updateSetupSummary();
+    }
+
+    function selectAllVisibleLessons() {
+      getSubjectLessonsForCurrentSemester().forEach((l) => selectedLessonIds.add(l.id));
+      document.getElementById("setup-alert").classList.add("hidden");
+      renderLessonsGrid();
+      updateSetupSummary();
+    }
+
+    function clearVisibleLessons() {
+      getSubjectLessonsForCurrentSemester().forEach((l) => selectedLessonIds.delete(l.id));
+      renderLessonsGrid();
+      updateSetupSummary();
+    }
+
+    function onFilterChange() {
+      document.getElementById("setup-alert").classList.add("hidden");
+      renderSubjectsGrid();
+      renderLessonsGrid();
+      updateSetupSummary();
+    }
+
+    function getMatchingQuestionsPool() {
+      const diff = document.getElementById("difficulty-select").value;
+      const visibleIds = new Set(
+        getSubjectLessonsForCurrentSemester()
+          .filter((l) => selectedLessonIds.has(l.id))
+          .map((l) => l.id)
+      );
+
+      return QUESTIONS.filter(
+        (q) => visibleIds.has(q.lessonId) && (diff === "all" || q.difficulty === diff)
+      );
+    }
+
+    function updateSetupSummary() {
+      const subjectLessonsAll = LESSONS.filter((l) => l.subject === selectedSubject);
+      const pool = getMatchingQuestionsPool();
+      const limitVal = Number(document.getElementById("question-limit").value);
+      const finalCount = Math.min(limitVal, pool.length);
+
+      document.getElementById("stat-total-lessons").textContent = subjectLessonsAll.length;
+      document.getElementById("stat-matching-questions").textContent = pool.length;
+      document.getElementById("start-badge").textContent =
+        finalCount > 0 ? `${finalCount} سؤال / تمرين` : "0 سؤال";
+    }
+
+    // =========================================================================
+    // 4. SHUFFLING & QUIZ ENGINE
+    // =========================================================================
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function prepareQuestionWithShuffledOptions(rawQuestion) {
+      const indexedOptions = rawQuestion.options.map((text, idx) => ({
+        text,
+        isCorrect: idx === rawQuestion.answer
+      }));
+      const shuffled = shuffleArray(indexedOptions);
+      const newAnswerIndex = shuffled.findIndex((item) => item.isCorrect);
+
+      return {
+        ...rawQuestion,
+        shuffledOptions: shuffled.map((item) => item.text),
+        shuffledAnswer: newAnswerIndex
+      };
+    }
+
+    function startQuiz(customRawQuestions = null, reviewingMistakesFlag = false) {
+      let rawPool = [];
+
+      if (!customRawQuestions) {
+        const pool = getMatchingQuestionsPool();
+        if (pool.length === 0) {
+          document.getElementById("setup-alert").classList.remove("hidden");
+          return;
+        }
+
+        const orderMode = document.getElementById("order-mode").value;
+        const limitVal = Number(document.getElementById("question-limit").value);
+
+        const ordered = orderMode === "shuffle" ? shuffleArray(pool) : [...pool];
+        rawPool = ordered.slice(0, Math.min(limitVal, ordered.length));
+        isReviewingMistakes = false;
+      } else {
+        rawPool = customRawQuestions;
+        isReviewingMistakes = reviewingMistakesFlag;
+      }
+
+      activeQuestions = rawPool.map(prepareQuestionWithShuffledOptions);
+      userAnswers = {};
+      streak = 0;
+      currentIndex = 0;
+
+      showSection("quiz-view");
+      renderQuestion();
+    }
+
+    function restartCurrentQuiz() {
+      const baseRaw = activeQuestions.map((q) => QUESTIONS.find((orig) => orig.id === q.id));
+      startQuiz(shuffleArray(baseRaw), isReviewingMistakes);
+    }
+
+    function renderQuestion() {
+      const q = activeQuestions[currentIndex];
+      const lesson = LESSONS.find((l) => l.id === q.lessonId);
+      const subjMeta = SUBJECTS.find((s) => s.name === lesson.subject);
+      const diffMeta = DIFFICULTY_LABELS[q.difficulty];
+      const total = activeQuestions.length;
+
+      const card = document.getElementById("question-card");
+      card.classList.remove("animate-card");
+      void card.offsetWidth;
+      card.classList.add("animate-card");
+
+      document.getElementById("q-counter").textContent =
+        `${isReviewingMistakes ? "مراجعة الأخطاء — " : ""}السؤال ${currentIndex + 1} من ${total}`;
+
+      const subjTag = document.getElementById("q-subject-tag");
+      subjTag.textContent = lesson.subject;
+      subjTag.className = `px-2.5 py-0.5 rounded-full text-xs font-extrabold ${subjMeta ? subjMeta.badge : "bg-emerald-100 text-emerald-800"}`;
+
+      const diffTag = document.getElementById("q-difficulty-tag");
+      diffTag.textContent = diffMeta.text;
+      diffTag.className = `px-2.5 py-0.5 rounded-full text-xs font-extrabold ${diffMeta.badge}`;
+
+      document.getElementById("q-lesson-name").textContent = lesson.title;
+      document.getElementById("q-semester-name").textContent = STAGES[selectedStage].label;
+      document.getElementById("q-text").textContent = q.question;
+
+      updateScoreBoard();
+
+      const progressPct = Math.round(((currentIndex + 1) / total) * 100);
+      document.getElementById("progress-bar").style.width = `${progressPct}%`;
+
+      const optionsContainer = document.getElementById("options-container");
+      optionsContainer.innerHTML = "";
+
+      const selectedOption = userAnswers[q.id];
+      const hasAnswered = selectedOption !== undefined;
+
+      q.shuffledOptions.forEach((optText, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.disabled = hasAnswered;
+
+        let stateClasses =
+          "border-slate-200 bg-slate-50/70 hover:bg-emerald-50/60 hover:border-emerald-400 text-slate-800";
+        let badgeClasses = "bg-white border-slate-300 text-slate-700";
+
+        if (hasAnswered) {
+          if (idx === q.shuffledAnswer) {
+            stateClasses = "border-emerald-600 bg-emerald-50 text-emerald-950 ring-2 ring-emerald-500/20";
+            badgeClasses = "bg-emerald-600 border-emerald-600 text-white";
+          } else if (idx === selectedOption && idx !== q.shuffledAnswer) {
+            stateClasses = "border-rose-500 bg-rose-50 text-rose-950";
+            badgeClasses = "bg-rose-600 border-rose-600 text-white";
+          } else {
+            stateClasses = "border-slate-200 bg-slate-50/50 text-slate-400 opacity-75";
+            badgeClasses = "bg-slate-100 border-slate-200 text-slate-400";
+          }
+        }
+
+        btn.className = `option-btn w-full text-right p-4 rounded-2xl border-2 flex items-center gap-3.5 ${stateClasses} ${
+          hasAnswered ? "cursor-default" : "cursor-pointer"
+        }`;
+
+        btn.innerHTML = `
+          <span class="w-8 h-8 rounded-xl border flex items-center justify-center text-sm font-black shrink-0 ${badgeClasses}">
+            ${OPTION_LABELS[idx] || idx + 1}
+          </span>
+          <span class="text-sm sm:text-base font-bold leading-relaxed flex-1">${optText}</span>
+        `;
+
+        if (!hasAnswered) {
+          btn.onclick = () => selectAnswer(idx);
+        }
+
+        optionsContainer.appendChild(btn);
+      });
+
+      const feedbackBox = document.getElementById("feedback-box");
+      if (hasAnswered) {
+        const isCorrect = selectedOption === q.shuffledAnswer;
+        feedbackBox.classList.remove("hidden");
+        feedbackBox.className = `rounded-2xl p-4 border animate-card ${
+          isCorrect
+            ? "bg-emerald-50/90 border-emerald-300 text-emerald-950"
+            : "bg-rose-50/90 border-rose-300 text-rose-950"
+        }`;
+
+        const icon = document.getElementById("feedback-icon");
+        icon.textContent = isCorrect ? "✓" : "✕";
+        icon.className = `w-7 h-7 rounded-full flex items-center justify-center font-black text-sm shrink-0 mt-0.5 ${
+          isCorrect ? "bg-emerald-600 text-white" : "bg-rose-600 text-white"
+        }`;
+
+        document.getElementById("feedback-title").textContent = isCorrect
+          ? "إجابة صحيحة! أحسنت"
+          : `إجابة غير صحيحة — الجواب الصحيح هو (${OPTION_LABELS[q.shuffledAnswer]})`;
+
+        document.getElementById("feedback-explanation").textContent = q.explanation;
+      } else {
+        feedbackBox.classList.add("hidden");
+      }
+
+      document.getElementById("prev-btn").disabled = currentIndex === 0;
+      const nextBtn = document.getElementById("next-btn");
+      nextBtn.textContent =
+        currentIndex === total - 1 ? "إنهاء وعرض النتيجة النهائية" : "السؤال التالي";
+    }
+
+    function selectAnswer(optionIndex) {
+      const q = activeQuestions[currentIndex];
+      if (userAnswers[q.id] !== undefined) return;
+      userAnswers[q.id] = optionIndex;
+
+      if (optionIndex === q.shuffledAnswer) {
+        streak += 1;
+      } else {
+        streak = 0;
+      }
+
+      updateScoreBoard();
+      renderQuestion();
+    }
+
+    function calculateCorrectCount() {
+      let correct = 0;
+      activeQuestions.forEach((q) => {
+        if (userAnswers[q.id] === q.shuffledAnswer) {
+          correct += 1;
+        }
+      });
+      return correct;
+    }
+
+    function updateScoreBoard() {
+      const correct = calculateCorrectCount();
+      const total = activeQuestions.length;
+      document.getElementById("score-value").textContent = correct;
+      document.getElementById("total-questions-label").textContent = total;
+      document.getElementById("streak-value").textContent = streak;
+    }
+
+    function nextQuestion() {
+      if (currentIndex < activeQuestions.length - 1) {
+        currentIndex += 1;
+        renderQuestion();
+      } else {
+        showSummary();
+      }
+    }
+
+    function prevQuestion() {
+      if (currentIndex > 0) {
+        currentIndex -= 1;
+        renderQuestion();
+      }
+    }
+
+    // =========================================================================
+    // 5. SUMMARY & MISTAKE REVIEW
+    // =========================================================================
+    function getMistakenQuestions() {
+      return activeQuestions.filter(
+        (q) => userAnswers[q.id] !== undefined && userAnswers[q.id] !== q.shuffledAnswer
+      );
+    }
+
+    function showSummary() {
+      const total = activeQuestions.length;
+      const correct = calculateCorrectCount();
+      const mistakes = getMistakenQuestions();
+      const percent = total > 0 ? Math.round((correct / total) * 100) : 0;
+
+      saveBestScore(percent);
+
+      document.getElementById("final-score").textContent = `${correct}/${total}`;
+      document.getElementById("final-percent").textContent = `${percent}%`;
+      document.getElementById("final-mistakes").textContent = mistakes.length;
+
+      let msg = "مراجعة طيبة! واصل التدرب لتثبيت المعلومات.";
+      if (percent >= 85) {
+        msg = "أداء ممتاز جداً! مستوى رائع لتلاميذ مؤسسة العرفان بمكناس.";
+      } else if (percent >= 60) {
+        msg = "نتيجة جيدة! راجع الأخطاء المسجلة أسفله وسترتفع نقطتك أكثر.";
+      } else {
+        msg = "بداية موفقة للمراجعة، اطلع على تصحيح الأخطاء ثم أعد الاختبار.";
+      }
+      document.getElementById("summary-message").textContent = msg;
+
+      const reviewMistakesBtn = document.getElementById("review-mistakes-btn");
+      reviewMistakesBtn.classList.toggle("hidden", mistakes.length === 0);
+
+      const listEl = document.getElementById("review-list");
+      listEl.innerHTML = "";
+
+      if (mistakes.length > 0) {
+        const heading = document.createElement("h3");
+        heading.className = "text-base sm:text-lg font-black text-slate-800 pt-2";
+        heading.textContent = `الأخطاء التي تحتاج إلى مراجعة (${mistakes.length}):`;
+        listEl.appendChild(heading);
+
+        mistakes.forEach((q, idx) => {
+          const chosen = userAnswers[q.id];
+          const lesson = LESSONS.find((l) => l.id === q.lessonId);
+
+          const item = document.createElement("div");
+          item.className =
+            "bg-white rounded-2xl p-4 sm:p-5 border border-rose-200/80 shadow-xs space-y-2";
+          item.innerHTML = `
+            <div class="flex items-center justify-between gap-2 text-xs font-extrabold text-slate-500">
+              <span>${lesson.subject} • ${lesson.title}</span>
+              <span class="px-2 py-0.5 rounded-full bg-rose-100 text-rose-700">خطأ #${idx + 1}</span>
+            </div>
+            <div class="text-sm sm:text-base font-black text-slate-900">${q.question}</div>
+            <div class="text-xs sm:text-sm space-y-1">
+              <div class="text-rose-700 font-bold">
+                اختيارك: (${OPTION_LABELS[chosen]}) ${q.shuffledOptions[chosen]}
+              </div>
+              <div class="text-emerald-700 font-extrabold">
+                الجواب الصحيح: (${OPTION_LABELS[q.shuffledAnswer]}) ${q.shuffledOptions[q.shuffledAnswer]}
+              </div>
+              <p class="text-slate-600 pt-1 leading-relaxed">${q.explanation}</p>
+            </div>
+          `;
+          listEl.appendChild(item);
+        });
+      }
+
+      showSection("summary-view");
+    }
+
+    function reviewMistakes() {
+      const mistakes = getMistakenQuestions();
+      if (mistakes.length === 0) return;
+      const rawMistakes = mistakes.map((m) => QUESTIONS.find((q) => q.id === m.id));
+      startQuiz(rawMistakes, true);
+    }
+
+    // =========================================================================
+    // 6. MODAL & KEYBOARD SHORTCUTS
+    // =========================================================================
+    function openInstallGuide() {
+      document.getElementById("install-modal").classList.remove("hidden");
+    }
+
+    function closeInstallGuide() {
+      document.getElementById("install-modal").classList.add("hidden");
+    }
+
+    document.addEventListener("keydown", (e) => {
+      const quizVisible = !document.getElementById("quiz-view").classList.contains("hidden");
+      if (!quizVisible) return;
+
+      const q = activeQuestions[currentIndex];
+      if (!q) return;
+
+      if (["1", "2", "3", "4"].includes(e.key)) {
+        const idx = Number(e.key) - 1;
+        if (idx < q.shuffledOptions.length && userAnswers[q.id] === undefined) {
+          selectAnswer(idx);
+        }
+      } else if (e.key === "Enter") {
+        if (userAnswers[q.id] !== undefined) {
+          nextQuestion();
+        }
+      }
+    });
+
+    // Initialize Application
+    loadBestScore();
+    renderStageCards();
+    renderSubjectsGrid();
+    renderLessonsGrid();
+    updateSetupSummary();
+    updateBannerBreadcrumb();
+  </script>
+</body>
+</html>
